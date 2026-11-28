@@ -58,3 +58,44 @@
     });
   }
 })();
+
+// The collection is readable before this enhancement initializes.
+for (const collection of document.querySelectorAll('[data-selects]')) {
+  const controls = collection.querySelector('[data-selects-controls]');
+  const buttons = [...controls.querySelectorAll('[data-selects-filter]')];
+  const region = controls.querySelector('[data-selects-region]');
+  const count = controls.querySelector('[data-selects-count]');
+  const empty = collection.querySelector('[data-selects-empty]');
+  const cards = [...collection.querySelectorAll('[data-selects-tags]')];
+  const all = buttons[0];
+  let active = all;
+
+  function showMatches(category) {
+    active.setAttribute('aria-pressed', 'false');
+    active = category;
+    active.setAttribute('aria-pressed', 'true');
+    const tag = active.dataset.selectsFilter;
+    let matches = 0;
+    for (const card of cards) {
+      const matchesTag = tag === 'all' || card.dataset.selectsTags.split(' ').includes(tag);
+      const matchesRegion = region.value === 'all' || card.dataset.selectsArea === region.value;
+      card.hidden = !matchesTag || !matchesRegion;
+      if (!card.hidden) matches++;
+    }
+    count.textContent = `顯示 ${matches} 項體驗`;
+    empty.hidden = matches > 0;
+  }
+
+  for (const button of buttons) {
+    button.addEventListener('click', () => showMatches(button));
+  }
+  region.addEventListener('change', () => showMatches(active));
+  empty.querySelector('[data-selects-reset]').addEventListener('click', () => {
+    region.value = 'all';
+    showMatches(all);
+    all.focus();
+  });
+
+  controls.hidden = false;
+  showMatches(all);
+}

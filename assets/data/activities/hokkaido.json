@@ -1,0 +1,1220 @@
+{
+  "schemaVersion": "1.0.0",
+  "collectionId": "next-stop-selects-hokkaido-winter",
+  "title": {
+    "en": "NEXT STOP. SELECTS — Hokkaido Winter Collection",
+    "zh-HK": "NEXT STOP. SELECTS｜北海道冬日精選"
+  },
+  "locale": "zh-HK",
+  "lastVerifiedDate": "2026-11-28",
+  "itinerarySource": {
+    "branch": "main",
+    "commit": "071ce30cbb2a185355a4d96ba23824fc37a02ce9",
+    "file": "hokkaido.html",
+    "url": "https://github.com/geolhc/travel-george/blob/071ce30cbb2a185355a4d96ba23824fc37a02ce9/hokkaido.html",
+    "liveUrl": "https://geolhc.github.io/travel-george/hokkaido.html"
+  },
+  "chapters": [
+    {
+      "id": "sapporo",
+      "number": 1,
+      "title": {
+        "en": "City of Lights",
+        "zh-HK": "札幌・城市燈火"
+      },
+      "href": "hokkaido.html#sapporo"
+    },
+    {
+      "id": "kiroro",
+      "number": 2,
+      "title": {
+        "en": "Into the White",
+        "zh-HK": "Kiroro・走進雪國"
+      },
+      "href": "hokkaido.html#kiroro"
+    },
+    {
+      "id": "otaru",
+      "number": 3,
+      "title": {
+        "en": "The Slow Escape",
+        "zh-HK": "小樽・慢遊港町"
+      },
+      "href": "hokkaido.html#otaru"
+    }
+  ],
+  "editorialMethod": {
+    "selection": "按冬季特色、現有章節嘅配合度、地域文化、交通便利及風雪時嘅彈性排序。",
+    "creatorExperience": "編輯推介屬公開資料研究；作者到訪或親身體驗待確認。",
+    "bookingLinks": "官方及平台連結按對應景點或產品查證；指定日期嘅庫存、預約及營運需再核對。平台資料頁及參考頁可作資料連結。",
+    "duration": "null 代表未填可核實嘅建議時長；個別條目列明平台估算、課程、乘車或點燈工序等範圍。",
+    "maps": "地圖連結使用與官方地點資料核對過嘅名稱或地址作搜尋定位。",
+    "rankingReferences": [
+      {
+        "name": "Trip.Best・Sapporo",
+        "url": "https://www.trip.com/toplist/tripbest/recommend/sapporo/best-things-to-do/100000002967/?locale=en-XX",
+        "type": "platform",
+        "supports": "札幌景點初步比較"
+      },
+      {
+        "name": "Trip.Best・Otaru",
+        "url": "https://www.trip.com/toplist/tripbest/otaru-best-things-to-do-10070014565090/?locale=en-US",
+        "type": "platform",
+        "supports": "小樽景點初步比較"
+      }
+    ]
+  },
+  "experiences": [
+    {
+      "id": "hokkaido-sapporo-munich-christmas-market",
+      "priority": 1,
+      "title": {
+        "en": "Munich Christmas Market in Sapporo",
+        "zh-HK": "札幌慕尼黑聖誕市集",
+        "ja": "ミュンヘン・クリスマス市 in Sapporo"
+      },
+      "destination": "sapporo",
+      "destinationLabel": "札幌",
+      "area": "札幌市中央區・大通公園西 1 至 2 丁目",
+      "category": {
+        "id": "seasonal_event",
+        "label": "冬季市集"
+      },
+      "editorialDescription": "黃昏沿大通公園逛木屋攤檔，試德式小食，再行去相鄰嘅白色燈節會場。",
+      "whyConsider": "市集源自札幌同慕尼黑嘅姊妹城市交流。2026 年會場延伸至西 1 丁目，可以由市集一路散步睇燈。",
+      "suggestedDuration": null,
+      "seasonalRelevance": [
+        {
+          "label": "2026 年聖誕市集",
+          "startDate": "2026-11-20",
+          "endDate": "2026-12-25",
+          "status": "announced"
+        }
+      ],
+      "setting": "outdoor",
+      "weatherDependency": "medium",
+      "weatherConsiderations": "會場主要喺戶外。落雪或路面結冰時，可縮短至西 1 至 2 丁目嘅市集路段。",
+      "accessibility": "位於市中心大通公園。冬天進出時留意地面積雪、攤檔之間嘅通道情況。",
+      "itineraryChapter": {
+        "id": "sapporo",
+        "number": 1,
+        "title": {
+          "en": "City of Lights",
+          "zh-HK": "札幌・城市燈火"
+        },
+        "href": "hokkaido.html#sapporo"
+      },
+      "itineraryFit": "可同札幌站一帶嘅夜景安排喺同一晚，市集可以獨立成行。",
+      "admission": "free",
+      "officialWebsiteUrl": "https://www.sapporo.travel/white-illumination/event/munich",
+      "officialBookingUrl": null,
+      "platformLinks": [],
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%A4%A7%E9%80%9A%E5%85%AC%E5%9C%92+%E8%A5%BF2%E4%B8%81%E7%9B%AE+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA",
+      "googleMapsLabel": "大通公園西 2 丁目",
+      "sources": [
+        {
+          "name": "札幌白色燈節・市集官方活動頁",
+          "url": "https://www.sapporo.travel/white-illumination/event/munich",
+          "type": "official_tourism",
+          "supports": "會場、攤檔與活動背景"
+        },
+        {
+          "name": "札幌市",
+          "url": "https://www.city.sapporo.jp/s394/240428.html",
+          "type": "municipal",
+          "supports": "2026 檔期、免費入場及西 1 丁目擴展"
+        },
+        {
+          "name": "札幌白色燈節・2026 舉辦公告",
+          "url": "https://www.sapporo.travel/white-illumination/news/detail/1150/",
+          "type": "official_tourism",
+          "supports": "相鄰大通會場位置及活動日期"
+        }
+      ],
+      "lastVerifiedDate": "2026-11-28",
+      "creatorExperience": {
+        "status": "unconfirmed",
+        "label": "編輯推介",
+        "isFirsthandVerified": false
+      },
+      "requiresConfirmation": [
+        "如遇風雪，查看主辦方當日公告及前往會場嘅步行路況。"
+      ],
+      "filterTags": [
+        "seasonal",
+        "food-coffee"
+      ]
+    },
+    {
+      "id": "hokkaido-otaru-canal-blue-hour",
+      "priority": 2,
+      "title": {
+        "en": "Otaru Canal at Blue Hour",
+        "zh-HK": "小樽運河藍調時刻",
+        "ja": "小樽運河（青の運河）"
+      },
+      "destination": "otaru",
+      "destinationLabel": "小樽",
+      "area": "小樽市港町・淺草橋街園至中央橋",
+      "category": {
+        "id": "heritage_walk",
+        "label": "港町散步"
+      },
+      "editorialDescription": "由淺草橋街園沿運河行向中央橋，黃昏睇石造倉庫、瓦斯燈同藍色燈飾倒映水面。",
+      "whyConsider": "一段短路線就可以感受到小樽嘅港口歷史，黃昏同入夜嘅景色各有味道。",
+      "suggestedDuration": null,
+      "seasonalRelevance": [
+        {
+          "label": "運河散步全年可安排",
+          "startDate": null,
+          "endDate": null,
+          "status": "year_round"
+        },
+        {
+          "label": "「青の運河」冬季藍燈",
+          "startDate": "2026-11-01",
+          "endDate": "2027-01-31",
+          "status": "announced"
+        }
+      ],
+      "setting": "outdoor",
+      "weatherDependency": "medium",
+      "weatherConsiderations": "水邊當風。石板路結冰時，可留喺淺草橋街園觀景，視乎路況再向中央橋步行。",
+      "accessibility": "北海道官方旅遊網指運河距 JR 小樽站步行約 10 分鐘；起點設於淺草橋街園。",
+      "itineraryChapter": {
+        "id": "otaru",
+        "number": 3,
+        "title": {
+          "en": "The Slow Escape",
+          "zh-HK": "小樽・慢遊港町"
+        },
+        "href": "hokkaido.html#otaru"
+      },
+      "itineraryFit": "適合作為小樽傍晚主景，可先逛堺町通，再按天氣決定散步長度。",
+      "admission": "free",
+      "officialWebsiteUrl": "https://otaru.gr.jp/shop/otarucanal",
+      "officialBookingUrl": null,
+      "platformLinks": [
+        {
+          "provider": "Trip.com",
+          "type": "attraction_guide",
+          "label": "小樽運河景點資料",
+          "url": "https://www.trip.com/travel-guide/attraction/otaru/otaru-canal-90716?curr=USD&locale=en-US&poiType=3&rankingId=10070014565090",
+          "verification": "page_verified"
+        }
+      ],
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E6%B5%85%E8%8D%89%E6%A9%8B%E8%A1%97%E5%9C%92+%E5%B0%8F%E6%A8%BD%E9%81%8B%E6%B2%B3+%E5%8C%97%E6%B5%B7%E9%81%93%E5%B0%8F%E6%A8%BD%E5%B8%82%E6%B8%AF%E7%94%BA",
+      "googleMapsLabel": "淺草橋街園（散步起點）",
+      "sources": [
+        {
+          "name": "小樽観光協会・小樽運河",
+          "url": "https://otaru.gr.jp/shop/otarucanal",
+          "type": "official_tourism",
+          "supports": "淺草橋街園、瓦斯燈及石造倉庫"
+        },
+        {
+          "name": "小樽観光協会・青の運河",
+          "url": "https://otaru.gr.jp/tourist/aonounga11-1-20271-31",
+          "type": "official_tourism",
+          "supports": "冬季藍燈檔期及範圍"
+        },
+        {
+          "name": "HOKKAIDO LOVE!・Otaru Canal",
+          "url": "https://www.visit-hokkaido.jp/en/spot/detail_10040.html",
+          "type": "official_tourism",
+          "supports": "港町歷史及 JR 小樽站步行資訊"
+        },
+        {
+          "name": "Trip.com",
+          "url": "https://www.trip.com/travel-guide/attraction/otaru/otaru-canal-90716?curr=USD&locale=en-US&poiType=3&rankingId=10070014565090",
+          "type": "platform",
+          "supports": "小樽運河景點資料"
+        }
+      ],
+      "lastVerifiedDate": "2026-11-28",
+      "creatorExperience": {
+        "status": "unconfirmed",
+        "label": "編輯推介",
+        "isFirsthandVerified": false
+      },
+      "requiresConfirmation": [
+        "查看當日路面及市方或觀光協會嘅臨時公告。"
+      ],
+      "filterTags": [
+        "scenic",
+        "slow-travel",
+        "seasonal"
+      ],
+      "media": {
+        "src": "otaru-canal.webp",
+        "alt": "黃昏嘅小樽運河同岸邊石造倉庫",
+        "width": 1200,
+        "height": 1800,
+        "credit": "Komatta",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Otaru_Canal_Dusk.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    },
+    {
+      "id": "hokkaido-kiroro-beginner-ski-lesson",
+      "priority": 3,
+      "title": {
+        "en": "Kiroro Beginner Private Ski Lesson",
+        "zh-HK": "Kiroro 初學者私人滑雪課",
+        "ja": "キロロ国際スキー＆スノーボードアカデミー プライベートレッスン"
+      },
+      "destination": "kiroro",
+      "destinationLabel": "Kiroro",
+      "area": "余市郡赤井川村・Kiroro Snow World",
+      "category": {
+        "id": "snow_sport",
+        "label": "雪地運動"
+      },
+      "editorialDescription": "由教練按程度帶住落雪地，由雙板滑雪基本動作同轉向開始。",
+      "whyConsider": "兩小時嘅官方私人班方便初學者留半日畀其他山間活動；可按需要在預約表提出中文教學要求。",
+      "suggestedDuration": {
+        "minimumMinutes": 120,
+        "maximumMinutes": 120,
+        "scope": "half_day_private_lesson",
+        "label": "官方半日私人課程 120 分鐘",
+        "sourceUrl": "https://www.kiroro.co.jp/ski_international_lesson/"
+      },
+      "seasonalRelevance": [
+        {
+          "label": "雪場 2026/27 雪季 11 月 28 日起開季；教練、雪道及纜車按當日營運",
+          "startDate": "2026-11-28",
+          "endDate": null,
+          "status": "operational_conditions_apply"
+        }
+      ],
+      "setting": "outdoor",
+      "weatherDependency": "high",
+      "weatherConsiderations": "初雪期只開放部分雪道同纜車。強風、積雪及能見度會影響課程安排，同日查營運狀態。",
+      "accessibility": "山區交通班次因路線及雪季階段而異。報名前向學院確認集合點及所需裝備。",
+      "itineraryChapter": {
+        "id": "kiroro",
+        "number": 2,
+        "title": {
+          "en": "Into the White",
+          "zh-HK": "Kiroro・走進雪國"
+        },
+        "href": "hokkaido.html#kiroro"
+      },
+      "itineraryFit": "適合 Kiroro 雪地活動時段；可以半日課配山腳午餐。",
+      "admission": "paid_reservation",
+      "officialWebsiteUrl": "https://www.kiroro.co.jp/ski_international_lesson/",
+      "officialBookingUrl": "https://www.kiroro.co.jp/ski_international_lesson/",
+      "platformLinks": [
+        {
+          "provider": "KKday",
+          "type": "alternative_provider_product",
+          "label": "同場地第三方六小時私人教練課",
+          "url": "https://www.kkday.com/zh-tw/product/621929",
+          "verification": "listing_verified_inventory_unchecked"
+        },
+        {
+          "provider": "Klook",
+          "type": "related_product",
+          "label": "雪票及裝備配套（另購項目）",
+          "url": "https://www.klook.com/en-US/activity/18138-kiroro-resort-snow-world-ticket-hokkaido/",
+          "verification": "listing_verified_inventory_unchecked"
+        },
+        {
+          "provider": "Trip.com",
+          "type": "attraction_guide",
+          "label": "Kiroro Snow World 雪場資料",
+          "url": "https://www.trip.com/travel-guide/attraction/akaigawa/kiroro-snow-world-71529472/",
+          "verification": "page_verified"
+        }
+      ],
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%AD%E3%83%AD%E3%83%AD%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89+%E3%83%9E%E3%82%A6%E3%83%B3%E3%83%86%E3%83%B3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC+%E8%B5%A4%E4%BA%95%E5%B7%9D%E6%9D%91+%E5%B8%B8%E7%9B%A4128-1",
+      "googleMapsLabel": "Kiroro Snow World・Mountain Center",
+      "sources": [
+        {
+          "name": "Kiroro International Ski & Snowboard Academy",
+          "url": "https://www.kiroro.co.jp/ski_international_lesson/",
+          "type": "operator",
+          "supports": "兩小時私人班、程度、語言及裝備雪票條款"
+        },
+        {
+          "name": "Kiroro Ski Resort・開季公告",
+          "url": "https://www.kiroro.co.jp/news/kiroro-snow-world-to-open-on-november-28-2026/",
+          "type": "operator",
+          "supports": "2026/27 開季日期及開放限制"
+        },
+        {
+          "name": "Kiroro Ski Resort・雪況及纜車狀態",
+          "url": "https://www.kiroro.co.jp/jp/winter/",
+          "type": "operator",
+          "supports": "即時雪道及纜車"
+        },
+        {
+          "name": "Kiroro Ski Resort・冬季交通",
+          "url": "https://www.kiroro.co.jp/access-winter/",
+          "type": "operator",
+          "supports": "山區交通與場地地址"
+        },
+        {
+          "name": "KKday",
+          "url": "https://www.kkday.com/zh-tw/product/621929",
+          "type": "platform",
+          "supports": "同場地第三方六小時私人教練課"
+        },
+        {
+          "name": "Klook",
+          "url": "https://www.klook.com/en-US/activity/18138-kiroro-resort-snow-world-ticket-hokkaido/",
+          "type": "platform",
+          "supports": "雪票及裝備配套（另購項目）"
+        },
+        {
+          "name": "Trip.com",
+          "url": "https://www.trip.com/travel-guide/attraction/akaigawa/kiroro-snow-world-71529472/",
+          "type": "platform",
+          "supports": "Kiroro Snow World 雪場資料"
+        }
+      ],
+      "lastVerifiedDate": "2026-11-28",
+      "creatorExperience": {
+        "status": "unconfirmed",
+        "label": "編輯推介",
+        "isFirsthandVerified": false
+      },
+      "requiresConfirmation": [
+        "確認教練語言、課程名額、集合點、中文教學及裝備雪票安排。",
+        "獨立核對 KKday 六小時課程嘅時間及條款、Klook 配套嘅季節及日期。"
+      ],
+      "filterTags": [
+        "seasonal"
+      ],
+      "officialBookingLabel": "官方課程及預約"
+    },
+    {
+      "id": "hokkaido-sapporo-jr-tower-t38",
+      "priority": 4,
+      "title": {
+        "en": "JR Tower Observatory T38",
+        "zh-HK": "札幌 JR Tower T38 展望台",
+        "ja": "JRタワー展望室 タワー・スリーエイト"
+      },
+      "destination": "sapporo",
+      "destinationLabel": "札幌",
+      "area": "札幌市中央區・JR 札幌站",
+      "category": {
+        "id": "observation_deck",
+        "label": "室內夜景"
+      },
+      "editorialDescription": "由札幌站直上 38 樓，喺暖笠笠嘅展望台睇市中心街道逐盞亮燈。",
+      "whyConsider": "車站直達，轉場負擔低。天色清晰時，札幌市中心方格街道嘅燈光特別有層次。",
+      "suggestedDuration": {
+        "minimumMinutes": 60,
+        "maximumMinutes": 120,
+        "scope": "platform_sightseeing_estimate",
+        "label": "Trip.Best 建議停留 1 至 2 小時",
+        "sourceUrl": "https://www.trip.com/toplist/tripbest/recommend/sapporo/best-things-to-do/100000002967/?locale=en-XX"
+      },
+      "seasonalRelevance": [
+        {
+          "label": "全年室內景點，冬天適合黃昏或入夜後到訪",
+          "startDate": null,
+          "endDate": null,
+          "status": "year_round"
+        }
+      ],
+      "setting": "indoor",
+      "weatherDependency": "low",
+      "weatherConsiderations": "室內可避風雪；低雲或大雪會遮住遠景。",
+      "accessibility": "JR 札幌站直結，由 Stellar Place East 6 樓展望台入口上樓。札幌官方旅遊網列有輪椅洗手間。",
+      "itineraryChapter": {
+        "id": "sapporo",
+        "number": 1,
+        "title": {
+          "en": "City of Lights",
+          "zh-HK": "札幌・城市燈火"
+        },
+        "href": "hokkaido.html#sapporo"
+      },
+      "itineraryFit": "札幌章節嘅低轉場夜景首選，市集步行段可按天氣調整。",
+      "admission": "paid_ticket",
+      "officialWebsiteUrl": "https://www.jr-tower.com/t38/",
+      "officialBookingUrl": null,
+      "platformLinks": [
+        {
+          "provider": "Trip.com",
+          "type": "attraction_guide",
+          "label": "JR Tower T38 景點資料",
+          "url": "https://www.trip.com/travel-guide/attraction/sapporo/jr-tower-observatory-94207?locale=en-US&poiType=3&rankingId=100000002967",
+          "verification": "page_verified"
+        }
+      ],
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=JR%E3%82%BF%E3%83%AF%E3%83%BC%E5%B1%95%E6%9C%9B%E5%AE%A4T38+%E6%9C%AD%E5%B9%8C%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E5%8C%975%E6%9D%A1%E8%A5%BF2%E4%B8%81%E7%9B%AE",
+      "googleMapsLabel": "JR Tower T38 展望台",
+      "sources": [
+        {
+          "name": "JR Tower",
+          "url": "https://www.jr-tower.com/t38/",
+          "type": "operator",
+          "supports": "展望台入場與樓層"
+        },
+        {
+          "name": "Welcome to Sapporo・夜景指南",
+          "url": "https://www.sapporo.travel/en/night-view-guide/spot/jrtower/",
+          "type": "official_tourism",
+          "supports": "札幌站直結及城市夜景"
+        },
+        {
+          "name": "Welcome to Sapporo・無障礙景點指南",
+          "url": "https://www.sapporo.travel/en/barrier-free/sapporo-barrier-free-sightseeing-spots/",
+          "type": "official_tourism",
+          "supports": "展望台無障礙設施"
+        },
+        {
+          "name": "Trip.Best・Sapporo",
+          "url": "https://www.trip.com/toplist/tripbest/recommend/sapporo/best-things-to-do/100000002967/?locale=en-XX",
+          "type": "platform",
+          "supports": "平台建議停留時間"
+        },
+        {
+          "name": "Trip.com",
+          "url": "https://www.trip.com/travel-guide/attraction/sapporo/jr-tower-observatory-94207?locale=en-US&poiType=3&rankingId=100000002967",
+          "type": "platform",
+          "supports": "JR Tower T38 景點資料"
+        }
+      ],
+      "lastVerifiedDate": "2026-11-28",
+      "creatorExperience": {
+        "status": "unconfirmed",
+        "label": "編輯推介",
+        "isFirsthandVerified": false
+      },
+      "requiresConfirmation": [
+        "按當日能見度選擇上樓時段；如使用輪椅，可查官方無障礙入口資訊。"
+      ],
+      "filterTags": [
+        "scenic"
+      ]
+    },
+    {
+      "id": "hokkaido-otaru-tenguyama-ropeway",
+      "priority": 5,
+      "title": {
+        "en": "Otaru Tenguyama Ropeway",
+        "zh-HK": "小樽天狗山纜車",
+        "ja": "小樽天狗山ロープウエイ"
+      },
+      "destination": "otaru",
+      "destinationLabel": "小樽",
+      "area": "小樽市最上・天狗山山麓站",
+      "category": {
+        "id": "ropeway",
+        "label": "山景纜車"
+      },
+      "editorialDescription": "坐纜車上山，從高處睇小樽港同石狩灣，趁日落睇港町景色轉入夜色。",
+      "whyConsider": "同運河散步形成自然對照：一個睇整個港町嘅輪廓，一個行入倉庫同水岸之間。",
+      "suggestedDuration": {
+        "minimumMinutes": 5,
+        "maximumMinutes": 5,
+        "scope": "one_way_ride_only",
+        "label": "纜車單程約 5 分鐘，另計等候及山頂停留",
+        "sourceUrl": "https://tenguyama.ckk.chuo-bus.co.jp/ropeway/"
+      },
+      "seasonalRelevance": [
+        {
+          "label": "2026/27 官方纜車冬季營運期",
+          "startDate": "2026-11-28",
+          "endDate": "2027-03-28",
+          "status": "announced"
+        }
+      ],
+      "setting": "mixed",
+      "weatherDependency": "high",
+      "weatherConsiderations": "強風可能影響纜車營運。低雲及大雪會遮住港景，山頂戶外觀景位置亦可能結冰。",
+      "accessibility": "可由小樽站轉乘巴士到山麓站。需要無障礙登車或山頂通道資訊時，先向營運方確認。",
+      "itineraryChapter": {
+        "id": "otaru",
+        "number": 3,
+        "title": {
+          "en": "The Slow Escape",
+          "zh-HK": "小樽・慢遊港町"
+        },
+        "href": "hokkaido.html#otaru"
+      },
+      "itineraryFit": "能見度好先上山；港景條件欠佳可改逛堺町通嘅室內選項。",
+      "admission": "paid_ticket",
+      "officialWebsiteUrl": "https://tenguyama.ckk.chuo-bus.co.jp/en/ropeway",
+      "officialBookingUrl": null,
+      "platformLinks": [
+        {
+          "provider": "Klook",
+          "type": "direct_product",
+          "label": "天狗山纜車來回票",
+          "url": "https://www.klook.com/en-US/activity/50815-mt-tengu-ropeway-otaru/",
+          "verification": "listing_verified_inventory_unchecked"
+        },
+        {
+          "provider": "KKday",
+          "type": "direct_product",
+          "label": "天狗山纜車來回票",
+          "url": "https://www.kkday.com/zh-tw/product/125844-otaru-tenguyama-ropeway-ticket",
+          "verification": "listing_verified_inventory_unchecked"
+        },
+        {
+          "provider": "Trip.com",
+          "type": "attraction_guide",
+          "label": "天狗山纜車景點資料",
+          "url": "https://www.trip.com/travel-guide/attraction/otaru/otaru-mttengu-ropeway-149280475?curr=USD&locale=en-US&poiType=66&rankingId=10070014565090",
+          "verification": "page_verified"
+        }
+      ],
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E6%A8%BD%E5%A4%A9%E7%8B%97%E5%B1%B1%E3%83%AD%E3%83%BC%E3%83%97%E3%82%A6%E3%82%A8%E3%82%A4+%E5%B1%B1%E9%BA%93%E9%A7%85+%E5%B0%8F%E6%A8%BD%E5%B8%82%E6%9C%80%E4%B8%8A2%E4%B8%81%E7%9B%AE16-15",
+      "googleMapsLabel": "天狗山纜車山麓站",
+      "sources": [
+        {
+          "name": "小樽天狗山ロープウエイ・冬季安排",
+          "url": "https://tenguyama.ckk.chuo-bus.co.jp/en/ropeway",
+          "type": "operator",
+          "supports": "冬季營運期及港町景觀"
+        },
+        {
+          "name": "小樽天狗山ロープウエイ・日文官網",
+          "url": "https://tenguyama.ckk.chuo-bus.co.jp/ropeway/",
+          "type": "operator",
+          "supports": "纜車單程所需時間"
+        },
+        {
+          "name": "小樽天狗山ロープウエイ・交通",
+          "url": "https://tenguyama.ckk.chuo-bus.co.jp/en/access",
+          "type": "operator",
+          "supports": "山麓站地址及巴士路線"
+        },
+        {
+          "name": "Klook",
+          "url": "https://www.klook.com/en-US/activity/50815-mt-tengu-ropeway-otaru/",
+          "type": "platform",
+          "supports": "天狗山纜車來回票"
+        },
+        {
+          "name": "KKday",
+          "url": "https://www.kkday.com/zh-tw/product/125844-otaru-tenguyama-ropeway-ticket",
+          "type": "platform",
+          "supports": "天狗山纜車來回票"
+        },
+        {
+          "name": "Trip.com",
+          "url": "https://www.trip.com/travel-guide/attraction/otaru/otaru-mttengu-ropeway-149280475?curr=USD&locale=en-US&poiType=66&rankingId=10070014565090",
+          "type": "platform",
+          "supports": "天狗山纜車景點資料"
+        }
+      ],
+      "lastVerifiedDate": "2026-11-28",
+      "creatorExperience": {
+        "status": "unconfirmed",
+        "label": "編輯推介",
+        "isFirsthandVerified": false
+      },
+      "requiresConfirmation": [
+        "出發前確認纜車當日狀態、末班下山時間、巴士回程及電子票適用日期。"
+      ],
+      "filterTags": [
+        "scenic",
+        "seasonal"
+      ]
+    },
+    {
+      "id": "hokkaido-otaru-music-box-workshop",
+      "priority": 6,
+      "title": {
+        "en": "Otaru Orgel Doh Music Box Workshop",
+        "zh-HK": "小樽遊工房音樂盒手作",
+        "ja": "小樽オルゴール堂 手作り体験 遊工房"
+      },
+      "destination": "otaru",
+      "destinationLabel": "小樽",
+      "area": "小樽市入船・堺町通南端一帶",
+      "category": {
+        "id": "craft_workshop",
+        "label": "工藝手作"
+      },
+      "editorialDescription": "喺遊工房揀一首旋律同玻璃小擺件，親手砌出一個帶得返屋企嘅音樂盒。",
+      "whyConsider": "將小樽音樂盒同玻璃設計變成一件有個人記憶嘅手信，亦係落雪日嘅室內選項。",
+      "suggestedDuration": {
+        "minimumMinutes": 30,
+        "maximumMinutes": 90,
+        "scope": "topping_free_workshop",
+        "label": "自由裝飾班製作約 30 至 90 分鐘，另加約 30 分鐘待乾取件",
+        "sourceUrl": "https://www.otaru-orgel.co.jp/craft-experience/topping-free",
+        "additionalWaitMinutes": 30
+      },
+      "seasonalRelevance": [
+        {
+          "label": "全年室內工房；按課程及座位安排",
+          "startDate": null,
+          "endDate": null,
+          "status": "year_round"
+        }
+      ],
+      "setting": "indoor",
+      "weatherDependency": "low",
+      "weatherConsiderations": "工房喺室內；大雪時預留步行時間，並留意取件同下一站嘅銜接。",
+      "accessibility": "遊工房地址係入船 1-1-5。需要無障礙入口或指定語言協助，可先聯絡工房。",
+      "itineraryChapter": {
+        "id": "otaru",
+        "number": 3,
+        "title": {
+          "en": "The Slow Escape",
+          "zh-HK": "小樽・慢遊港町"
+        },
+        "href": "hokkaido.html#otaru"
+      },
+      "itineraryFit": "同堺町通、北一硝子可排成一段步行路線；待乾期間可安排附近短停留。",
+      "admission": "paid_reservation",
+      "officialWebsiteUrl": "https://www.otaru-orgel.co.jp/craft-experience/topping-free",
+      "officialBookingUrl": "https://www.otaru-orgel.co.jp/craft-experience/reserve",
+      "platformLinks": [
+        {
+          "provider": "Trip.com",
+          "type": "related_attraction_guide",
+          "label": "小樽音樂盒堂本館景點資料",
+          "url": "https://www.trip.com/travel-guide/attraction/otaru/otaru-music-box-museum-99983?curr=USD&locale=en-US&poiType=3&rankingId=10070014565090",
+          "verification": "page_verified"
+        }
+      ],
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%B0%8F%E6%A8%BD%E3%82%AA%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%AB%E5%A0%82+%E6%89%8B%E4%BD%9C%E3%82%8A%E4%BD%93%E9%A8%93+%E9%81%8A%E5%B7%A5%E6%88%BF+%E5%B0%8F%E6%A8%BD%E5%B8%82%E5%85%A5%E8%88%B91%E4%B8%81%E7%9B%AE1%E7%95%AA5%E5%8F%B7",
+      "googleMapsLabel": "遊工房（手作教室）",
+      "sources": [
+        {
+          "name": "小樽オルゴール堂・自由裝飾班",
+          "url": "https://www.otaru-orgel.co.jp/craft-experience/topping-free",
+          "type": "operator",
+          "supports": "製作時間、取件及預約規則"
+        },
+        {
+          "name": "小樽オルゴール堂・手作體驗",
+          "url": "https://www.otaru-orgel.co.jp/craft-experience",
+          "type": "operator",
+          "supports": "遊工房地址及課程"
+        },
+        {
+          "name": "小樽オルゴール堂・製作體驗預約",
+          "url": "https://www.otaru-orgel.co.jp/craft-experience/reserve",
+          "type": "operator",
+          "supports": "官方預約入口"
+        },
+        {
+          "name": "小樽観光協会・遊工房",
+          "url": "https://otaru.gr.jp/shop/orgel-doh-youkobo",
+          "type": "official_tourism",
+          "supports": "核對遊工房地址"
+        },
+        {
+          "name": "Trip.com",
+          "url": "https://www.trip.com/travel-guide/attraction/otaru/otaru-music-box-museum-99983?curr=USD&locale=en-US&poiType=3&rankingId=10070014565090",
+          "type": "platform",
+          "supports": "小樽音樂盒堂本館景點資料"
+        }
+      ],
+      "lastVerifiedDate": "2026-11-28",
+      "creatorExperience": {
+        "status": "unconfirmed",
+        "label": "編輯推介",
+        "isFirsthandVerified": false
+      },
+      "requiresConfirmation": [
+        "確認自由裝飾班座位、語言支援及取件安排；以入船 1-1-5 嘅遊工房為準。"
+      ],
+      "filterTags": [
+        "culture",
+        "slow-travel"
+      ],
+      "officialBookingLabel": "官方工作坊預約"
+    },
+    {
+      "id": "hokkaido-otaru-kitaichi-hall",
+      "priority": 7,
+      "title": {
+        "en": "Kitaichi Glass Sangokan & Kitaichi Hall",
+        "zh-HK": "北一硝子三號館・北一 Hall",
+        "ja": "北一硝子 三号館・北一ホール"
+      },
+      "destination": "otaru",
+      "destinationLabel": "小樽",
+      "area": "小樽市堺町・堺町通",
+      "category": {
+        "id": "heritage_cafe",
+        "label": "工藝展售與咖啡"
+      },
+      "editorialDescription": "逛過玻璃器皿後，坐喺由舊漁業倉庫改建嘅咖啡廳，睇 167 盞油燈照住石牆同木樑。",
+      "whyConsider": "油燈、倉庫建築同玻璃工藝都同港町歷史有關。風雪大時，啱喺堺町通安排一段室內休息。",
+      "suggestedDuration": {
+        "minimumMinutes": 30,
+        "maximumMinutes": 30,
+        "scope": "lamp_lighting_window_only",
+        "label": "官網列出點燈工序時段約 30 分鐘",
+        "sourceUrl": "https://kitaichiglass.co.jp/kitaichihall/"
+      },
+      "seasonalRelevance": [
+        {
+          "label": "全年室內景點，冬季適合做堺町通暖身停留",
+          "startDate": null,
+          "endDate": null,
+          "status": "year_round"
+        }
+      ],
+      "setting": "indoor",
+      "weatherDependency": "low",
+      "weatherConsiderations": "館內可避風雪。遇上路面結冰，預留沿堺町通步行嘅時間。",
+      "accessibility": "北海道官方旅遊網指三號館距 JR 南小樽站步行約 10 分鐘。有無障礙座位需要可先問館方。",
+      "itineraryChapter": {
+        "id": "otaru",
+        "number": 3,
+        "title": {
+          "en": "The Slow Escape",
+          "zh-HK": "小樽・慢遊港町"
+        },
+        "href": "hokkaido.html#otaru"
+      },
+      "itineraryFit": "適合堺町通工藝散步；如想睇點燈，可將呢站排喺當日較早時段。",
+      "admission": "retail_and_optional_purchase",
+      "officialWebsiteUrl": "https://kitaichiglass.co.jp/kitaichihall/",
+      "officialBookingUrl": null,
+      "platformLinks": [
+        {
+          "provider": "Trip.com",
+          "type": "attraction_guide",
+          "label": "北一硝子三號館景點資料",
+          "url": "https://us.trip.com/travel-guide/attraction/otaru/kitaichi-glass-iii-85840/",
+          "verification": "page_verified"
+        }
+      ],
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8C%97%E4%B8%80%E7%A1%9D%E5%AD%90+%E4%B8%89%E5%8F%B7%E9%A4%A8+%E5%8C%97%E4%B8%80%E3%83%9B%E3%83%BC%E3%83%AB+%E5%B0%8F%E6%A8%BD%E5%B8%82%E5%A0%BA%E7%94%BA7-26",
+      "googleMapsLabel": "北一硝子三號館・北一 Hall",
+      "sources": [
+        {
+          "name": "北一硝子・北一 Hall",
+          "url": "https://kitaichiglass.co.jp/kitaichihall/",
+          "type": "operator",
+          "supports": "油燈、點燈工序及座位安排"
+        },
+        {
+          "name": "HOKKAIDO LOVE!・Kitaichi Glass Sangokan",
+          "url": "https://www.visit-hokkaido.jp/en/spot/detail_10037.html",
+          "type": "official_tourism",
+          "supports": "漁業倉庫歷史、玻璃工藝及步行資訊"
+        },
+        {
+          "name": "Trip.com",
+          "url": "https://us.trip.com/travel-guide/attraction/otaru/kitaichi-glass-iii-85840/",
+          "type": "platform",
+          "supports": "北一硝子三號館景點資料"
+        }
+      ],
+      "lastVerifiedDate": "2026-11-28",
+      "creatorExperience": {
+        "status": "unconfirmed",
+        "label": "編輯推介",
+        "isFirsthandVerified": false
+      },
+      "requiresConfirmation": [
+        "如想看點燈或聽現場鋼琴，出發前查館方公告。咖啡廳座位按現場安排。"
+      ],
+      "filterTags": [
+        "culture",
+        "food-coffee",
+        "slow-travel"
+      ]
+    },
+    {
+      "id": "hokkaido-sapporo-beer-museum",
+      "priority": 8,
+      "title": {
+        "en": "Sapporo Beer Museum",
+        "zh-HK": "札幌啤酒博物館",
+        "ja": "サッポロビール博物館"
+      },
+      "destination": "sapporo",
+      "destinationLabel": "札幌",
+      "area": "札幌市東區・苗穗",
+      "category": {
+        "id": "museum",
+        "label": "飲食文化與歷史"
+      },
+      "editorialDescription": "沿展品了解北海道啤酒釀造史，可用繁體中文語音自助參觀，或預約日語導賞連試飲。",
+      "whyConsider": "啤酒釀造同札幌早期產業發展有關，遇上風雪時亦可安排一段室內文化行程。",
+      "suggestedDuration": {
+        "minimumMinutes": 55,
+        "maximumMinutes": 55,
+        "scope": "official_guided_tour_with_tasting",
+        "label": "官方導賞連試飲約 55 分鐘",
+        "sourceUrl": "https://www.sapporobeer.jp/english/brewery/s_museum/"
+      },
+      "seasonalRelevance": [
+        {
+          "label": "全年室內展覽；休館與導賞場次以官網為準",
+          "startDate": null,
+          "endDate": null,
+          "status": "year_round"
+        }
+      ],
+      "setting": "indoor",
+      "weatherDependency": "low",
+      "weatherConsiderations": "展覽喺室內，JR 苗穗站至場館有一段露天步行路。",
+      "accessibility": "由 JR 苗穗站北口步行約 8 分鐘。館方列有可停靠各樓層嘅小型升降機。",
+      "itineraryChapter": {
+        "id": "sapporo",
+        "number": 1,
+        "title": {
+          "en": "City of Lights",
+          "zh-HK": "札幌・城市燈火"
+        },
+        "href": "hokkaido.html#sapporo"
+      },
+      "itineraryFit": "可同札幌市區景點互換；想留多啲時間行街，可揀自助參觀。",
+      "admission": "paid_ticket_optional_guided_reservation",
+      "officialWebsiteUrl": "https://www.sapporobeer.jp/english/brewery/s_museum/",
+      "officialBookingUrl": "https://www.sapporobeer.jp/brewery/s_museum/kengaku/",
+      "platformLinks": [],
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%B5%E3%83%83%E3%83%9D%E3%83%AD%E3%83%93%E3%83%BC%E3%83%AB%E5%8D%9A%E7%89%A9%E9%A4%A8+%E6%9C%AD%E5%B9%8C%E5%B8%82%E6%9D%B1%E5%8C%BA%E5%8C%977%E6%9D%A1%E6%9D%B19%E4%B8%81%E7%9B%AE1-1",
+      "googleMapsLabel": "札幌啤酒博物館",
+      "sources": [
+        {
+          "name": "Sapporo Breweries・博物館英文官網",
+          "url": "https://www.sapporobeer.jp/english/brewery/s_museum/",
+          "type": "operator",
+          "supports": "自助參觀收費、繁中語音、日語導賞、時長及交通"
+        },
+        {
+          "name": "Sapporo Breweries・利用案内",
+          "url": "https://www.sapporobeer.jp/brewery/s_museum/kengaku/",
+          "type": "operator",
+          "supports": "官方入場及導賞預約路徑"
+        }
+      ],
+      "lastVerifiedDate": "2026-11-28",
+      "creatorExperience": {
+        "status": "unconfirmed",
+        "label": "編輯推介",
+        "isFirsthandVerified": false
+      },
+      "requiresConfirmation": [
+        "如想參加導賞，核對開館日、場次及預約；繁中語音適用於自助導覽。"
+      ],
+      "filterTags": [
+        "culture"
+      ],
+      "officialBookingLabel": "官方導賞及預約"
+    },
+    {
+      "id": "hokkaido-kiroro-brasserie-akaigawa",
+      "priority": 9,
+      "title": {
+        "en": "Brasserie Akaigawa",
+        "zh-HK": "赤井川山腳小館",
+        "ja": "ブラッスリー Akaigawa"
+      },
+      "destination": "kiroro",
+      "destinationLabel": "Kiroro",
+      "area": "余市郡赤井川村・Kiroro 纜車山麓站 1 樓",
+      "category": {
+        "id": "local_food",
+        "label": "山區餐飲"
+      },
+      "editorialDescription": "喺山腳食碗熱麵，嚐下用赤井川村蔬菜同肉類做嘅菜式。",
+      "whyConsider": "步調可以跟天氣走；呢餐亦係一個認識赤井川食材嘅機會。",
+      "suggestedDuration": null,
+      "seasonalRelevance": [
+        {
+          "label": "官方餐飲頁列為雪場開季至 2027 年 3 月 31 日，屬預定安排",
+          "startDate": "2026-11-28",
+          "endDate": "2027-03-31",
+          "status": "provisional"
+        }
+      ],
+      "setting": "indoor",
+      "weatherDependency": "low",
+      "weatherConsiderations": "餐廳設於室內。山區道路、接駁或雪場臨時調整仍會影響到達。",
+      "accessibility": "位於纜車山麓站 1 樓。地圖定位設於山麓站；如需無障礙通道，可先問營運方。",
+      "itineraryChapter": {
+        "id": "kiroro",
+        "number": 2,
+        "title": {
+          "en": "Into the White",
+          "zh-HK": "Kiroro・走進雪國"
+        },
+        "href": "hokkaido.html#kiroro"
+      },
+      "itineraryFit": "適合雪地活動後午餐，亦可放入 Kiroro 嘅慢遊時段。",
+      "admission": "paid_dining",
+      "officialWebsiteUrl": "https://www.kiroro.co.jp/dining/",
+      "officialBookingUrl": null,
+      "platformLinks": [],
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E3%82%AD%E3%83%AD%E3%83%AD%E3%82%B4%E3%83%B3%E3%83%89%E3%83%A9%E5%B1%B1%E9%BA%93%E9%A7%85+%E3%82%AD%E3%83%AD%E3%83%AD%E3%82%B9%E3%83%8E%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%AB%E3%83%89+%E8%B5%A4%E4%BA%95%E5%B7%9D%E6%9D%91",
+      "googleMapsLabel": "Kiroro 纜車山麓站（餐廳在 1 樓）",
+      "sources": [
+        {
+          "name": "Kiroro Ski Resort・餐飲官方指南",
+          "url": "https://www.kiroro.co.jp/dining/",
+          "type": "operator",
+          "supports": "營業季節、山麓位置及地道食材"
+        },
+        {
+          "name": "Kiroro Ski Resort・日文餐飲指南",
+          "url": "https://www.kiroro.co.jp/ja/dining/",
+          "type": "operator",
+          "supports": "餐廳原名及樓層"
+        },
+        {
+          "name": "Kiroro Ski Resort・2026/27 雪季指南",
+          "url": "https://www.kiroro.co.jp/wp-content/themes/kiroro_new_v2/doc/skiguide-2026-27-en.pdf",
+          "type": "operator",
+          "supports": "山麓站 1 樓及當地食材"
+        },
+        {
+          "name": "Kiroro Ski Resort・開季公告",
+          "url": "https://www.kiroro.co.jp/news/kiroro-snow-world-to-open-on-november-28-2026/",
+          "type": "operator",
+          "supports": "雪場開季日"
+        }
+      ],
+      "lastVerifiedDate": "2026-11-28",
+      "creatorExperience": {
+        "status": "unconfirmed",
+        "label": "編輯推介",
+        "isFirsthandVerified": false
+      },
+      "requiresConfirmation": [
+        "初雪期餐飲屬預定營運，先查當日供餐同接駁；特色麵食以現場餐牌為準。"
+      ],
+      "filterTags": [
+        "seasonal",
+        "food-coffee"
+      ]
+    },
+    {
+      "id": "hokkaido-sapporo-shiroi-koibito-park",
+      "priority": 10,
+      "title": {
+        "en": "Shiroi Koibito Park",
+        "zh-HK": "白色戀人公園",
+        "ja": "白い恋人パーク"
+      },
+      "destination": "sapporo",
+      "destinationLabel": "札幌",
+      "area": "札幌市西區・宮之澤",
+      "category": {
+        "id": "food_factory",
+        "label": "甜點與製菓文化"
+      },
+      "editorialDescription": "睇北海道名物白色戀人點樣製作，之後可以揀甜點或報名做曲奇；冬季有戶外燈飾。",
+      "whyConsider": "工場同甜點體驗足以安排一個下午選項，花園燈飾亦可以獨立參觀。",
+      "suggestedDuration": {
+        "minimumMinutes": 60,
+        "maximumMinutes": 180,
+        "scope": "platform_sightseeing_estimate",
+        "label": "Trip.Best 建議停留 1 至 3 小時",
+        "sourceUrl": "https://www.trip.com/toplist/tripbest/recommend/sapporo/best-things-to-do/100000002967/?locale=en-XX"
+      },
+      "seasonalRelevance": [
+        {
+          "label": "工場及甜點設施按日營運",
+          "startDate": null,
+          "endDate": null,
+          "status": "year_round"
+        },
+        {
+          "label": "2026/27 Sweet Illumination 戶外燈飾",
+          "startDate": "2026-12-01",
+          "endDate": "2027-03-31",
+          "status": "announced"
+        }
+      ],
+      "setting": "mixed",
+      "weatherDependency": "medium",
+      "weatherConsiderations": "大風雪時可優先安排室內工場同甜點體驗；花園觀燈須按戶外路況調整。",
+      "accessibility": "可由地鐵宮之澤站步行至園區；園內無障礙路線詳情可向園方查詢。",
+      "itineraryChapter": {
+        "id": "sapporo",
+        "number": 1,
+        "title": {
+          "en": "City of Lights",
+          "zh-HK": "札幌・城市燈火"
+        },
+        "href": "hokkaido.html#sapporo"
+      },
+      "itineraryFit": "宮之澤同苗穗分處市區兩邊。時間緊湊時，可按興趣喺白色戀人公園同啤酒博物館揀一個。",
+      "admission": "free_and_paid_areas",
+      "officialWebsiteUrl": "https://www.shiroikoibitopark.jp/en/",
+      "officialBookingUrl": "https://www.shiroikoibitopark.jp/en/facilities.html",
+      "platformLinks": [
+        {
+          "provider": "Klook",
+          "type": "product_reference",
+          "label": "白色戀人公園入場產品頁",
+          "url": "https://www.klook.com/en-US/activity/204811-shiroi-koibito-park-admission-ticket/",
+          "verification": "listing_verified_no_live_booking_options_seen"
+        },
+        {
+          "provider": "Trip.com",
+          "type": "attraction_guide",
+          "label": "白色戀人公園景點資料",
+          "url": "https://www.trip.com/travel-guide/attraction/sapporo/shiroi-koibito-park-10758631?locale=en-US",
+          "verification": "page_verified"
+        }
+      ],
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E3%81%84%E6%81%8B%E4%BA%BA%E3%83%91%E3%83%BC%E3%82%AF+%E6%9C%AD%E5%B9%8C%E5%B8%82%E8%A5%BF%E5%8C%BA%E5%AE%AE%E3%81%AE%E6%B2%A22%E6%9D%A12%E4%B8%81%E7%9B%AE11-36",
+      "googleMapsLabel": "白色戀人公園",
+      "sources": [
+        {
+          "name": "白色戀人公園",
+          "url": "https://www.shiroikoibitopark.jp/en/",
+          "type": "operator",
+          "supports": "工場、甜點及工作坊"
+        },
+        {
+          "name": "白色戀人公園・Sweet Illumination 2026",
+          "url": "https://www.shiroikoibitopark.jp/illumination/",
+          "type": "operator",
+          "supports": "燈飾日期及免費入場"
+        },
+        {
+          "name": "白色戀人公園・設施及門券",
+          "url": "https://www.shiroikoibitopark.jp/en/facilities.html",
+          "type": "operator",
+          "supports": "免費與付費區、官方預約"
+        },
+        {
+          "name": "白色戀人公園・交通",
+          "url": "https://www.shiroikoibitopark.jp/en/access.html",
+          "type": "operator",
+          "supports": "地址及地鐵交通"
+        },
+        {
+          "name": "Trip.Best・Sapporo",
+          "url": "https://www.trip.com/toplist/tripbest/recommend/sapporo/best-things-to-do/100000002967/?locale=en-XX",
+          "type": "platform",
+          "supports": "平台建議停留時間"
+        },
+        {
+          "name": "Klook",
+          "url": "https://www.klook.com/en-US/activity/204811-shiroi-koibito-park-admission-ticket/",
+          "type": "platform",
+          "supports": "白色戀人公園入場產品頁"
+        },
+        {
+          "name": "Trip.com",
+          "url": "https://www.trip.com/travel-guide/attraction/sapporo/shiroi-koibito-park-10758631?locale=en-US",
+          "type": "platform",
+          "supports": "白色戀人公園景點資料"
+        }
+      ],
+      "lastVerifiedDate": "2026-11-28",
+      "creatorExperience": {
+        "status": "unconfirmed",
+        "label": "編輯推介",
+        "isFirsthandVerified": false
+      },
+      "requiresConfirmation": [
+        "園區夜間燈飾由 2026 年 12 月 1 日開始；工場、甜點班同夜間花園各有安排。",
+        "Klook 產品頁未見可用訂位選項；以園方票務頁查看指定日期。"
+      ],
+      "filterTags": [
+        "seasonal",
+        "culture",
+        "food-coffee"
+      ],
+      "officialBookingLabel": "官方設施及門券"
+    }
+  ],
+  "furtherConfirmation": [
+    {
+      "topic": "Kiroro 雪季營運",
+      "relatedExperienceIds": [
+        "hokkaido-kiroro-beginner-ski-lesson",
+        "hokkaido-kiroro-brasserie-akaigawa"
+      ],
+      "notes": "雪場 11 月 28 日開季，Snow Activity World 另訂 12 月 12 日開季，並視乎積雪。租借、雪票、教練、餐飲及山區交通各自按官方當日安排核對。",
+      "sourceUrls": [
+        "https://www.kiroro.co.jp/news/kiroro-snow-world-to-open-on-november-28-2026/",
+        "https://www.kiroro.co.jp/kiroro-snow-activity-world/",
+        "https://www.kiroro.co.jp/access-winter/",
+        "https://www.kiroro.co.jp/dining/"
+      ]
+    },
+    {
+      "topic": "能見度及山區交通",
+      "relatedExperienceIds": [
+        "hokkaido-otaru-tenguyama-ropeway"
+      ],
+      "notes": "核對天狗山纜車、末班回程及巴士，並確認觀景台能見度。",
+      "sourceUrls": [
+        "https://tenguyama.ckk.chuo-bus.co.jp/en/ropeway",
+        "https://tenguyama.ckk.chuo-bus.co.jp/en/access"
+      ]
+    },
+    {
+      "topic": "分店及平台產品",
+      "relatedExperienceIds": [
+        "hokkaido-otaru-music-box-workshop",
+        "hokkaido-sapporo-shiroi-koibito-park"
+      ],
+      "notes": "遊工房用入船 1-1-5 嘅官方報名資料；白色戀人公園指定日期門票及工作坊查官方票務。",
+      "sourceUrls": [
+        "https://otaru.gr.jp/shop/orgel-doh-youkobo",
+        "https://www.shiroikoibitopark.jp/en/facilities.html"
+      ]
+    },
+    {
+      "topic": "創作者體驗狀態",
+      "relatedExperienceIds": [
+        "hokkaido-sapporo-munich-christmas-market",
+        "hokkaido-otaru-canal-blue-hour",
+        "hokkaido-kiroro-beginner-ski-lesson",
+        "hokkaido-sapporo-jr-tower-t38",
+        "hokkaido-otaru-tenguyama-ropeway",
+        "hokkaido-otaru-music-box-workshop",
+        "hokkaido-otaru-kitaichi-hall",
+        "hokkaido-sapporo-beer-museum",
+        "hokkaido-kiroro-brasserie-akaigawa",
+        "hokkaido-sapporo-shiroi-koibito-park"
+      ],
+      "notes": "如日後收到作者親身體驗確認，再更新個別卡片狀態。",
+      "sourceUrls": []
+    }
+  ],
+  "destination": "hokkaido",
+  "presentation": {
+    "title": "北海道冬日精選",
+    "description": "由札幌嘅冬日燈火，到 Kiroro 嘅雪地同小樽嘅港町工藝，揀一兩站加入你嘅旅程。",
+    "plan": {
+      "href": "#journey-plan",
+      "label": "查看北海道行程"
+    },
+    "featuredId": "hokkaido-otaru-canal-blue-hour",
+    "filters": [
+      {
+        "id": "seasonal",
+        "label": "Seasonal",
+        "translation": "季節限定"
+      },
+      {
+        "id": "scenic",
+        "label": "Scenic",
+        "translation": "風景"
+      },
+      {
+        "id": "culture",
+        "label": "Culture",
+        "translation": "文化"
+      },
+      {
+        "id": "food-coffee",
+        "label": "Food & Coffee",
+        "translation": "飲食與咖啡"
+      },
+      {
+        "id": "slow-travel",
+        "label": "Slow Travel",
+        "translation": "慢遊"
+      }
+    ]
+  }
+}
