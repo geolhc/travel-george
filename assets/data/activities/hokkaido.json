@@ -44,9 +44,9 @@
     }
   ],
   "editorialMethod": {
-    "selection": "按冬季特色、現有章節嘅配合度、地域文化、交通便利及風雪時嘅彈性排序。",
-    "creatorExperience": "編輯推介屬公開資料研究；作者到訪或親身體驗待確認。",
-    "bookingLinks": "官方及平台連結按對應景點或產品查證；指定日期嘅庫存、預約及營運需再核對。平台資料頁及參考頁可作資料連結。",
+    "selection": "按冬日特色、地方文化、交通和風雪天的彈性，挑選可配合沿途各站的體驗。",
+    "creatorExperience": "旅途精選由 George 獨立編選，資料來自公開來源。經確認的親身體驗會另作標示。",
+    "bookingLinks": "官方資訊、平台景點指南與預訂產品各有標示。指定日期的營業、預約和名額請向營運方或平台確認。",
     "duration": "null 代表未填可核實嘅建議時長；個別條目列明平台估算、課程、乘車或點燈工序等範圍。",
     "maps": "地圖連結使用與官方地點資料核對過嘅名稱或地址作搜尋定位。",
     "rankingReferences": [
@@ -80,8 +80,8 @@
         "id": "seasonal_event",
         "label": "冬季市集"
       },
-      "editorialDescription": "黃昏沿大通公園逛木屋攤檔，試德式小食，再行去相鄰嘅白色燈節會場。",
-      "whyConsider": "市集源自札幌同慕尼黑嘅姊妹城市交流。2026 年會場延伸至西 1 丁目，可以由市集一路散步睇燈。",
+      "editorialDescription": "黃昏沿大通公園走過一排排木屋攤檔，嚐點德式小食，再散步去看白色燈節。",
+      "whyConsider": "市集源於札幌與慕尼黑的姊妹城市交流。2026 年攤位延伸至西 1 丁目，可沿大通公園一路看燈。",
       "suggestedDuration": null,
       "seasonalRelevance": [
         {
@@ -93,7 +93,7 @@
       ],
       "setting": "outdoor",
       "weatherDependency": "medium",
-      "weatherConsiderations": "會場主要喺戶外。落雪或路面結冰時，可縮短至西 1 至 2 丁目嘅市集路段。",
+      "weatherConsiderations": "會場主要在戶外。下雪或路面結冰時，可縮短至西 1 至 2 丁目的市集路段。",
       "accessibility": "位於市中心大通公園。冬天進出時留意地面積雪、攤檔之間嘅通道情況。",
       "itineraryChapter": {
         "id": "sapporo",
@@ -138,7 +138,7 @@
         "isFirsthandVerified": false
       },
       "requiresConfirmation": [
-        "如遇風雪，查看主辦方當日公告及前往會場嘅步行路況。"
+        "如遇風雪，查看主辦方當日公告和前往會場的步行路況。"
       ],
       "filterTags": [
         "seasonal",
@@ -160,8 +160,8 @@
         "id": "heritage_walk",
         "label": "港町散步"
       },
-      "editorialDescription": "由淺草橋街園沿運河行向中央橋，黃昏睇石造倉庫、瓦斯燈同藍色燈飾倒映水面。",
-      "whyConsider": "一段短路線就可以感受到小樽嘅港口歷史，黃昏同入夜嘅景色各有味道。",
+      "editorialDescription": "黃昏從淺草橋街園走向中央橋，看石造倉庫、煤氣燈和冬日的藍色燈飾倒映在水面。",
+      "whyConsider": "從港口的舊倉庫到橋邊的燈影，走一小段便可看見天色怎樣改變運河。",
       "suggestedDuration": null,
       "seasonalRelevance": [
         {
@@ -179,7 +179,7 @@
       ],
       "setting": "outdoor",
       "weatherDependency": "medium",
-      "weatherConsiderations": "水邊當風。石板路結冰時，可留喺淺草橋街園觀景，視乎路況再向中央橋步行。",
+      "weatherConsiderations": "水邊當風。石板路結冰時，可留在淺草橋街園觀景，視乎路況再走向中央橋。",
       "accessibility": "北海道官方旅遊網指運河距 JR 小樽站步行約 10 分鐘；起點設於淺草橋街園。",
       "itineraryChapter": {
         "id": "otaru",
@@ -238,7 +238,7 @@
         "isFirsthandVerified": false
       },
       "requiresConfirmation": [
-        "查看當日路面及市方或觀光協會嘅臨時公告。"
+        "查看當日路面及市方或觀光協會的臨時公告。"
       ],
       "filterTags": [
         "scenic",
@@ -247,7 +247,7 @@
       ],
       "media": {
         "src": "otaru-canal.webp",
-        "alt": "黃昏嘅小樽運河同岸邊石造倉庫",
+        "alt": "黃昏的小樽運河與岸邊的石造倉庫",
         "width": 1200,
         "height": 1800,
         "credit": "Komatta",
@@ -271,8 +271,8 @@
         "id": "snow_sport",
         "label": "雪地運動"
       },
-      "editorialDescription": "由教練按程度帶住落雪地，由雙板滑雪基本動作同轉向開始。",
-      "whyConsider": "兩小時嘅官方私人班方便初學者留半日畀其他山間活動；可按需要在預約表提出中文教學要求。",
+      "editorialDescription": "第一次站上雪地，可跟教練從雙板滑雪的基本動作和轉向學起。",
+      "whyConsider": "兩小時的官方私人班可配合半日的山間行程。如需中文教學，可在預約表提出。",
       "suggestedDuration": {
         "minimumMinutes": 120,
         "maximumMinutes": 120,
@@ -290,7 +290,7 @@
       ],
       "setting": "outdoor",
       "weatherDependency": "high",
-      "weatherConsiderations": "初雪期只開放部分雪道同纜車。強風、積雪及能見度會影響課程安排，同日查營運狀態。",
+      "weatherConsiderations": "初雪期只開放部分雪道及纜車。強風、積雪及能見度均可能影響課堂，請查當日營運狀態。",
       "accessibility": "山區交通班次因路線及雪季階段而異。報名前向學院確認集合點及所需裝備。",
       "itineraryChapter": {
         "id": "kiroro",
@@ -381,8 +381,8 @@
         "isFirsthandVerified": false
       },
       "requiresConfirmation": [
-        "確認教練語言、課程名額、集合點、中文教學及裝備雪票安排。",
-        "獨立核對 KKday 六小時課程嘅時間及條款、Klook 配套嘅季節及日期。"
+        "預約前確認教練語言、名額、集合點、裝備和雪票。",
+        "另行核對 KKday 六小時課程的時間及條款，以及 Klook 配套的適用季節與日期。"
       ],
       "filterTags": [
         "seasonal"
@@ -404,8 +404,8 @@
         "id": "observation_deck",
         "label": "室內夜景"
       },
-      "editorialDescription": "由札幌站直上 38 樓，喺暖笠笠嘅展望台睇市中心街道逐盞亮燈。",
-      "whyConsider": "車站直達，轉場負擔低。天色清晰時，札幌市中心方格街道嘅燈光特別有層次。",
+      "editorialDescription": "由札幌站直上 38 樓，在室內看街道逐盞亮燈。",
+      "whyConsider": "天色清朗時，可看清市中心方格街道的輪廓。展望台直通車站，適合抵埗當晚順道造訪。",
       "suggestedDuration": {
         "minimumMinutes": 60,
         "maximumMinutes": 120,
@@ -423,7 +423,7 @@
       ],
       "setting": "indoor",
       "weatherDependency": "low",
-      "weatherConsiderations": "室內可避風雪；低雲或大雪會遮住遠景。",
+      "weatherConsiderations": "展望台在室內，低雲或大雪可能遮住遠景。",
       "accessibility": "JR 札幌站直結，由 Stellar Place East 6 樓展望台入口上樓。札幌官方旅遊網列有輪椅洗手間。",
       "itineraryChapter": {
         "id": "sapporo",
@@ -488,7 +488,7 @@
         "isFirsthandVerified": false
       },
       "requiresConfirmation": [
-        "按當日能見度選擇上樓時段；如使用輪椅，可查官方無障礙入口資訊。"
+        "可按能見度選擇上樓時間。使用輪椅的旅客可查官方無障礙入口資訊。"
       ],
       "filterTags": [
         "scenic"
@@ -509,8 +509,8 @@
         "id": "ropeway",
         "label": "山景纜車"
       },
-      "editorialDescription": "坐纜車上山，從高處睇小樽港同石狩灣，趁日落睇港町景色轉入夜色。",
-      "whyConsider": "同運河散步形成自然對照：一個睇整個港町嘅輪廓，一個行入倉庫同水岸之間。",
+      "editorialDescription": "乘纜車上天狗山，趁日落看小樽港和石狩灣漸入夜色。",
+      "whyConsider": "先在山上看港町的輪廓，再走到運河邊細看石造倉庫。",
       "suggestedDuration": {
         "minimumMinutes": 5,
         "maximumMinutes": 5,
@@ -528,7 +528,7 @@
       ],
       "setting": "mixed",
       "weatherDependency": "high",
-      "weatherConsiderations": "強風可能影響纜車營運。低雲及大雪會遮住港景，山頂戶外觀景位置亦可能結冰。",
+      "weatherConsiderations": "強風可能影響纜車營運。低雲及大雪會遮住港景，山頂的戶外觀景處亦可能結冰。",
       "accessibility": "可由小樽站轉乘巴士到山麓站。需要無障礙登車或山頂通道資訊時，先向營運方確認。",
       "itineraryChapter": {
         "id": "otaru",
@@ -613,7 +613,7 @@
         "isFirsthandVerified": false
       },
       "requiresConfirmation": [
-        "出發前確認纜車當日狀態、末班下山時間、巴士回程及電子票適用日期。"
+        "出發前確認纜車運作、末班下山時間、回程巴士及電子票適用日期。"
       ],
       "filterTags": [
         "scenic",
@@ -635,8 +635,8 @@
         "id": "craft_workshop",
         "label": "工藝手作"
       },
-      "editorialDescription": "喺遊工房揀一首旋律同玻璃小擺件，親手砌出一個帶得返屋企嘅音樂盒。",
-      "whyConsider": "將小樽音樂盒同玻璃設計變成一件有個人記憶嘅手信，亦係落雪日嘅室內選項。",
+      "editorialDescription": "到遊工房選一首旋律，配上玻璃小擺件，做一個可以帶回家的音樂盒。",
+      "whyConsider": "一首自己選的旋律，也可以是一件小樽手信。下雪時，可在工房多留一會。",
       "suggestedDuration": {
         "minimumMinutes": 30,
         "maximumMinutes": 90,
@@ -655,7 +655,7 @@
       ],
       "setting": "indoor",
       "weatherDependency": "low",
-      "weatherConsiderations": "工房喺室內；大雪時預留步行時間，並留意取件同下一站嘅銜接。",
+      "weatherConsiderations": "工房設於室內。遇上大雪，可為步行和取件預留時間。",
       "accessibility": "遊工房地址係入船 1-1-5。需要無障礙入口或指定語言協助，可先聯絡工房。",
       "itineraryChapter": {
         "id": "otaru",
@@ -720,7 +720,7 @@
         "isFirsthandVerified": false
       },
       "requiresConfirmation": [
-        "確認自由裝飾班座位、語言支援及取件安排；以入船 1-1-5 嘅遊工房為準。"
+        "確認自由裝飾班座位、語言支援和取件安排。地址以入船 1-1-5 的遊工房為準。"
       ],
       "filterTags": [
         "culture",
@@ -743,8 +743,8 @@
         "id": "heritage_cafe",
         "label": "工藝展售與咖啡"
       },
-      "editorialDescription": "逛過玻璃器皿後，坐喺由舊漁業倉庫改建嘅咖啡廳，睇 167 盞油燈照住石牆同木樑。",
-      "whyConsider": "油燈、倉庫建築同玻璃工藝都同港町歷史有關。風雪大時，啱喺堺町通安排一段室內休息。",
+      "editorialDescription": "看過玻璃器皿，可到舊漁業倉庫改建的咖啡廳歇腳。167 盞油燈照着石牆與木樑。",
+      "whyConsider": "在堺町通逛過工藝小店，留一段時間看看舊倉庫的木樑和油燈。",
       "suggestedDuration": {
         "minimumMinutes": 30,
         "maximumMinutes": 30,
@@ -762,7 +762,7 @@
       ],
       "setting": "indoor",
       "weatherDependency": "low",
-      "weatherConsiderations": "館內可避風雪。遇上路面結冰，預留沿堺町通步行嘅時間。",
+      "weatherConsiderations": "館內可避風雪。路面結冰時，可預留多一點時間沿堺町通步行。",
       "accessibility": "北海道官方旅遊網指三號館距 JR 南小樽站步行約 10 分鐘。有無障礙座位需要可先問館方。",
       "itineraryChapter": {
         "id": "otaru",
@@ -815,7 +815,7 @@
         "isFirsthandVerified": false
       },
       "requiresConfirmation": [
-        "如想看點燈或聽現場鋼琴，出發前查館方公告。咖啡廳座位按現場安排。"
+        "如想看點燈或聽現場鋼琴，先查館方公告。咖啡廳座位按現場安排。"
       ],
       "filterTags": [
         "culture",
@@ -838,8 +838,8 @@
         "id": "museum",
         "label": "飲食文化與歷史"
       },
-      "editorialDescription": "沿展品了解北海道啤酒釀造史，可用繁體中文語音自助參觀，或預約日語導賞連試飲。",
-      "whyConsider": "啤酒釀造同札幌早期產業發展有關，遇上風雪時亦可安排一段室內文化行程。",
+      "editorialDescription": "循展品認識北海道的啤酒釀造史。可用繁體中文語音自助參觀，或預約附試飲的日語導賞。",
+      "whyConsider": "從釀造工藝認識札幌的早期產業。遇上風雪，亦可留在室內慢慢看展。",
       "suggestedDuration": {
         "minimumMinutes": 55,
         "maximumMinutes": 55,
@@ -857,7 +857,7 @@
       ],
       "setting": "indoor",
       "weatherDependency": "low",
-      "weatherConsiderations": "展覽喺室內，JR 苗穗站至場館有一段露天步行路。",
+      "weatherConsiderations": "展覽設於室內，從 JR 苗穗站步行往場館須經過露天路段。",
       "accessibility": "由 JR 苗穗站北口步行約 8 分鐘。館方列有可停靠各樓層嘅小型升降機。",
       "itineraryChapter": {
         "id": "sapporo",
@@ -896,7 +896,7 @@
         "isFirsthandVerified": false
       },
       "requiresConfirmation": [
-        "如想參加導賞，核對開館日、場次及預約；繁中語音適用於自助導覽。"
+        "出發前查開館日及導賞預約。繁體中文語音適用於自助參觀。"
       ],
       "filterTags": [
         "culture"
@@ -918,8 +918,8 @@
         "id": "local_food",
         "label": "山區餐飲"
       },
-      "editorialDescription": "喺山腳食碗熱麵，嚐下用赤井川村蔬菜同肉類做嘅菜式。",
-      "whyConsider": "步調可以跟天氣走；呢餐亦係一個認識赤井川食材嘅機會。",
+      "editorialDescription": "在山腳吃一碗熱麵，看看餐牌上有哪些用赤井川村蔬菜和肉類做的菜式。",
+      "whyConsider": "雪地活動前後，可到山腳歇一歇，順道認識赤井川的食材。",
       "suggestedDuration": null,
       "seasonalRelevance": [
         {
@@ -931,7 +931,7 @@
       ],
       "setting": "indoor",
       "weatherDependency": "low",
-      "weatherConsiderations": "餐廳設於室內。山區道路、接駁或雪場臨時調整仍會影響到達。",
+      "weatherConsiderations": "餐廳在室內，山區道路、接駁和雪場營運仍可能受天氣影響。",
       "accessibility": "位於纜車山麓站 1 樓。地圖定位設於山麓站；如需無障礙通道，可先問營運方。",
       "itineraryChapter": {
         "id": "kiroro",
@@ -982,7 +982,7 @@
         "isFirsthandVerified": false
       },
       "requiresConfirmation": [
-        "初雪期餐飲屬預定營運，先查當日供餐同接駁；特色麵食以現場餐牌為準。"
+        "初雪期屬預定營運，先查當日供餐與接駁。特色麵食以現場餐牌為準。"
       ],
       "filterTags": [
         "seasonal",
@@ -1004,8 +1004,8 @@
         "id": "food_factory",
         "label": "甜點與製菓文化"
       },
-      "editorialDescription": "睇北海道名物白色戀人點樣製作，之後可以揀甜點或報名做曲奇；冬季有戶外燈飾。",
-      "whyConsider": "工場同甜點體驗足以安排一個下午選項，花園燈飾亦可以獨立參觀。",
+      "editorialDescription": "看看白色戀人餅乾怎樣製作，再挑一份甜品，或報名做曲奇。冬季還有戶外燈飾。",
+      "whyConsider": "可留一個下午看工場、做甜品，也可另選晚上到花園看燈。",
       "suggestedDuration": {
         "minimumMinutes": 60,
         "maximumMinutes": 180,
@@ -1029,7 +1029,7 @@
       ],
       "setting": "mixed",
       "weatherDependency": "medium",
-      "weatherConsiderations": "大風雪時可優先安排室內工場同甜點體驗；花園觀燈須按戶外路況調整。",
+      "weatherConsiderations": "遇上風雪，可優先參觀室內工場或安排甜品體驗。花園觀燈視乎戶外路況。",
       "accessibility": "可由地鐵宮之澤站步行至園區；園內無障礙路線詳情可向園方查詢。",
       "itineraryChapter": {
         "id": "sapporo",
@@ -1113,8 +1113,8 @@
         "isFirsthandVerified": false
       },
       "requiresConfirmation": [
-        "園區夜間燈飾由 2026 年 12 月 1 日開始；工場、甜點班同夜間花園各有安排。",
-        "Klook 產品頁未見可用訂位選項；以園方票務頁查看指定日期。"
+        "夜間燈飾由 2026 年 12 月 1 日開始。工場、甜品班和夜間花園各有營運安排。",
+        "核對時 Klook 未列可用預訂選項。指定日期請查園方票務頁。"
       ],
       "filterTags": [
         "seasonal",
@@ -1182,11 +1182,11 @@
   ],
   "destination": "hokkaido",
   "presentation": {
-    "title": "北海道冬日精選",
-    "description": "由札幌嘅冬日燈火，到 Kiroro 嘅雪地同小樽嘅港町工藝，揀一兩站加入你嘅旅程。",
+    "title": "北海道旅途精選",
+    "description": "從札幌的冬日市集，到 Kiroro 的雪地，再到小樽的港町工藝，挑一兩站加入你的路線。",
     "plan": {
       "href": "#journey-plan",
-      "label": "查看北海道行程"
+      "label": "查看北海道旅行指南"
     },
     "featuredId": "hokkaido-otaru-canal-blue-hour",
     "filters": [
