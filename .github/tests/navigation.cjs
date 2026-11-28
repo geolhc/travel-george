@@ -14,6 +14,10 @@ const path = require('node:path');
         await page.goto('http://127.0.0.1:8765/' + path.basename(process.cwd()) + '/' + file, { waitUntil: 'domcontentloaded' });
         await page.locator('.nav-ready').waitFor();
         assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), file + ' overflow at ' + width);
+        await page.keyboard.press('Tab');
+        assert(await page.locator('.skip-link').evaluate(el => el === document.activeElement));
+        await page.keyboard.press('Enter');
+        await page.waitForFunction(() => document.activeElement === document.querySelector('main'));
         const toggle = page.locator('.nav-toggle');
         if (width < 701) {
           await toggle.focus();

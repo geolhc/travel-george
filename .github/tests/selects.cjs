@@ -59,6 +59,17 @@ const cardSelector = '[data-selects-tags]';
       console.log(`${width}px: SELECTS entry, filters, reset and itinerary links passed`);
     }
 
+    const tallPage = await browser.newPage({ viewport: { width: 1440, height: 1200 }, reducedMotion: 'reduce' });
+    for (const id of ['sapporo', 'kiroro', 'otaru']) {
+      await tallPage.goto(base + 'hokkaido.html#' + id, { waitUntil: 'domcontentloaded' });
+      await tallPage.waitForFunction(chapter => {
+        const current = document.querySelector('.chapter-map [aria-current="location"]');
+        return current?.hash === '#' + chapter;
+      }, id);
+    }
+    await tallPage.close();
+    console.log('1440×1200: direct chapter links mark the chapter at the top of the reading area');
+
     const page = await browser.newPage({ javaScriptEnabled: false, reducedMotion: 'reduce' });
     await page.goto(collectionUrl, { waitUntil: 'domcontentloaded' });
     const collection = page.locator('[data-selects]');

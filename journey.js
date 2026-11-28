@@ -9,7 +9,8 @@
     queued = false;
     const distance = document.documentElement.scrollHeight - innerHeight;
     header.style.setProperty('--read', distance > 0 ? Math.min(1, Math.max(0, scrollY / distance)) : 0);
-    const line = innerHeight * .45;
+    // Use the reading position just below the sticky masthead at every viewport height.
+    const line = header.getBoundingClientRect().bottom + 32;
     const active = chapters.findIndex(scene => {
       const bounds = scene.getBoundingClientRect();
       return bounds.top <= line && bounds.bottom >= line;
