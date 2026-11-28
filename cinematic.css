@@ -1,9 +1,25 @@
-.journal-header .brand,.george-footer .footer-brand {display:inline-flex;flex-direction:column;align-items:flex-start;gap:2px}
+:root {
+  --brand-midnight: #0b1723;
+  --brand-ivory: #fff4df;
+  --brand-gold: #e3bc88;
+}
+.journal-header .brand {
+  display: inline-flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: .55rem;
+  min-height: 44px;
+  white-space: nowrap;
+}
+.journal-header .brand img { flex: none; width: 36px; height: 36px; }
+.journal-header .brand-type { display: grid; gap: 3px; }
 .journal-header .brand strong,.george-footer .footer-brand strong {font:700 1.65rem/.9 "Space Grotesk",sans-serif;letter-spacing:-.075em}
-.journal-header .brand span:last-child,.george-footer .footer-brand span {display:block;font:600 .64rem/1.35 var(--trip-mono);letter-spacing:.18em}
-.film-home .journal-header {background:#111e20;color:#fffaf0;border-color:#405050}
-.film-home .journal-header .brand span:last-child,.film-home .journal-header nav a:hover {color:#f2cfac}
-.film-cover {position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;min-height:100vh;min-height:100svh;background:#111e20;color:#fffaf0;padding:clamp(2rem,7vw,8rem) max(6%,calc((100% - 1160px)/2)) 1.3rem;box-sizing:border-box}
+.journal-header .brand small,.george-footer .footer-brand span {display:block;font:600 .64rem/1.35 var(--trip-mono);letter-spacing:.18em}
+.journal-header .brand small { color: #73542d; }
+.george-footer .footer-brand {display:inline-flex;flex-direction:column;align-items:flex-start;gap:2px}
+.film-home .journal-header {background:var(--brand-midnight);color:var(--brand-ivory);border-color:#405050}
+.film-home .journal-header .brand small,.film-home .journal-header nav a:hover {color:var(--brand-gold)}
+.film-cover {position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;min-height:100vh;min-height:100svh;background:var(--brand-midnight);color:#fffaf0;padding:clamp(2rem,7vw,8rem) max(6%,calc((100% - 1160px)/2)) 1.3rem;box-sizing:border-box}
 .film-still,.film-cover::before {position:absolute;inset:0;width:100%;height:100%;z-index:-1}
 .film-still {object-fit:cover;object-position:50% 56%;z-index:-2}
 .film-cover::before {content:"";background:linear-gradient(90deg,rgba(5,17,20,.87),rgba(5,17,20,.18) 84%),linear-gradient(0deg,rgba(5,17,20,.91),transparent 65%)}
@@ -40,8 +56,8 @@
   position: sticky;
   top: -16px;
   z-index: 15;
-  color: #fffaf0;
-  background: #152324;
+  color: var(--brand-ivory);
+  background: var(--brand-midnight);
   border-bottom: 1px solid #52615d;
 }
 .journal-header.nav-ready .masthead {
@@ -51,12 +67,12 @@
   flex-wrap: nowrap;
 }
 .journal-header.nav-ready.compact {
-  background: rgba(17, 30, 32, .96);
+  background: rgba(11, 23, 35, .96);
   backdrop-filter: blur(8px);
 }
-.journal-header.nav-ready .brand span:last-child,
-.journal-header.nav-ready nav a:hover { color: #f1d0aa; }
-.journal-header.nav-ready nav a { color: #fffaf0; }
+.journal-header.nav-ready .brand small,
+.journal-header.nav-ready nav a:hover { color: var(--brand-gold); }
+.journal-header.nav-ready nav a { color: var(--brand-ivory); }
 .journal-header.nav-ready nav a[aria-current] {
   text-decoration: underline;
   text-underline-offset: .4em;
@@ -98,7 +114,7 @@ main[id], main [id], main section[id] { scroll-margin-top: 80px; }
     width: auto; max-height: calc(100svh - 60px); overflow-y: auto;
     display: grid; grid-template-columns: 1fr; gap: 0;
     margin: 0; padding: .35rem max(5%,1rem) .7rem;
-    background: #152324; border-bottom: 1px solid #63746b;
+    background: var(--brand-midnight); border-bottom: 1px solid #63746b;
   }
   .journal-header.nav-ready .masthead #site-nav[hidden] { display: none; }
   .journal-header.nav-ready .masthead #site-nav a { justify-content: flex-start; min-height: 46px; }
@@ -107,6 +123,10 @@ main[id], main [id], main section[id] { scroll-margin-top: 80px; }
   .film-still { object-position: 52% 53%; }
   .film-foot { gap: .3rem 1rem; }
   .chapter-pair { grid-template-columns: 1fr; }
+}
+@media (max-width: 360px) {
+  .journal-header .brand strong { font-size: 1.35rem; }
+  .journal-header .brand small { display: none; }
 }
 @media (prefers-reduced-motion: no-preference) {
   html {scroll-behavior: smooth;}
