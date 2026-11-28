@@ -5,7 +5,9 @@ on:
       - '*.html'
       - '*.css'
       - '*.js'
-      - '.github/tests/navigation.cjs'
+      - 'assets/data/activities/*.json'
+      - 'scripts/render-selects.py'
+      - '.github/tests/*.cjs'
       - '.github/workflows/navigation.yml'
 permissions:
   contents: read
@@ -15,6 +17,8 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+      - name: Verify pre-rendered SELECTS content
+        run: python3 scripts/render-selects.py hokkaido --check
       - name: Install isolated browser test dependency
         run: |
           npm install --prefix "$RUNNER_TEMP/nav-test" --no-audit --no-fund playwright@1.56.1
@@ -24,3 +28,4 @@ jobs:
           server=$!
           trap 'kill "$server"' EXIT
           NODE_PATH="$RUNNER_TEMP/nav-test/node_modules" node .github/tests/navigation.cjs
+          NODE_PATH="$RUNNER_TEMP/nav-test/node_modules" node .github/tests/selects.cjs

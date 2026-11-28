@@ -84,3 +84,185 @@
 .chapter-position::-webkit-progress-bar { background: #909999; }
 .chapter-position::-webkit-progress-value { background: currentColor; }
 .chapter-position::-moz-progress-bar { background: currentColor; }
+
+/* SELECTS shares the journey's paper, ink and display typography. */
+.selects-shortcut,
+.selects-home {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .35rem .85rem;
+  min-height: 44px;
+  color: var(--atmosphere);
+  text-underline-offset: .22em;
+}
+.selects-shortcut { margin-bottom: 1.2rem; }
+.selects-shortcut [lang="en"],
+.selects-home [lang="en"],
+.selects-kicker {
+  font: 600 .78rem/1.5 var(--trip-mono);
+  letter-spacing: .13em;
+}
+.selects-home {
+  grid-column: 1/-1;
+  padding: .6rem 1rem;
+  border-block: 1px solid #a3b1ae;
+  background: #e9ece5;
+  justify-self: start;
+}
+.selects-home:hover { background: #dce5e4; }
+
+.selects-collection {
+  width: min(90%,72rem);
+  margin: clamp(2.5rem,6vw,5rem) auto 0;
+  padding: clamp(1rem,4vw,3.5rem);
+  border-top: 3px solid var(--atmosphere);
+  background: #ecebe3;
+  color: var(--atmosphere);
+}
+.selects-collection [hidden] { display: none; }
+.selects-heading { max-width: 43rem; margin-bottom: clamp(1.5rem,4vw,3rem); }
+.selects-kicker { margin: 0 0 .8rem; }
+.selects-heading h2 {
+  margin: 0;
+  font: 700 clamp(1.85rem,5vw,3.35rem)/1.25 "Noto Serif HK", Georgia, serif;
+}
+.selects-heading > p:not(.selects-kicker) { margin: .75rem 0 .55rem; }
+.selects-collection summary {
+  min-height: 44px;
+  padding-block: .6rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: .9rem;
+}
+.selects-method dl { margin: 0; font-size: .9rem; }
+.selects-method dt { font-weight: 700; }
+.selects-method dd { margin: 0 0 .6rem; }
+.selects-controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .65rem 1rem;
+  margin-bottom: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #a3b1ae;
+}
+.selects-filters { display: flex; gap: .4rem; flex-wrap: wrap; }
+.selects-collection :is(button, select) {
+  min-width: 44px;
+  min-height: 44px;
+  padding: .35rem .75rem;
+  border: 1px solid #899c9b;
+  border-radius: 0;
+  background: #f9f7ee;
+  color: var(--atmosphere);
+  cursor: pointer;
+  font: 600 .83rem var(--trip-mono);
+}
+.selects-collection button:hover { border-color: var(--atmosphere); }
+.selects-collection button[aria-pressed="true"] {
+  border-color: var(--atmosphere);
+  background: var(--atmosphere);
+  color: #fff8ec;
+}
+.selects-region { display: flex; gap: .55rem; align-items: center; font-size: .88rem; }
+.selects-count { flex-basis: 100%; margin: 0; font-size: .88rem; }
+.selects-empty { padding: 1rem; background: #f9f7ee; }
+.selects-empty p { margin-top: 0; }
+
+.selects-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; }
+.selects-card {
+  min-width: 0;
+  border: 1px solid #b7c1bb;
+  background: #f9f7ee;
+}
+.selects-card--featured {
+  display: grid;
+  grid-column: 1/-1;
+  grid-template-columns: minmax(0,1.2fr) minmax(0,1fr);
+  border-color: var(--atmosphere);
+}
+.selects-visual { position: relative; margin: 0; }
+figure.selects-visual { min-height: 20rem; }
+.selects-visual img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 58%;
+}
+.selects-visual figcaption {
+  position: absolute;
+  inset: auto 0 0;
+  padding: .5rem .75rem;
+  background: #142228e8;
+  color: #fff8ec;
+  font-size: .75rem;
+}
+.selects-visual figcaption a { color: inherit; }
+.selects-type {
+  display: flex;
+  align-items: end;
+  min-height: clamp(8rem,15vw,13rem);
+  padding: 1rem;
+  background: var(--atmosphere);
+  border-bottom: 4px solid var(--tint);
+  color: #fff8ec;
+}
+.selects-card[data-selects-area="kiroro"] .selects-type { background: #dbe6e7; color: #203940; }
+.selects-card[data-selects-area="otaru"] .selects-type { background: #483c36; color: #fff3dc; }
+.selects-type span {
+  font: italic 400 clamp(1.8rem,3vw,2.65rem)/.98 var(--journal-display);
+  max-width: 15ch;
+}
+.selects-card-copy { min-width: 0; padding: clamp(1rem,2.4vw,1.75rem); }
+.selects-card-copy p { margin: 0 0 .65rem; }
+.selects-card-copy h3 {
+  font: 700 1.23rem/1.45 "Noto Serif HK", Georgia, serif;
+  margin: 0 0 .45rem;
+}
+.selects-card--featured h3 { font-size: clamp(1.55rem,3vw,2.3rem); }
+.selects-meta,
+.selects-editorial,
+.selects-area { font-size: .84rem; }
+.selects-editorial { font-weight: 700; }
+.selects-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 .9rem;
+  padding: 0;
+  margin: .25rem 0 0;
+  list-style: none;
+}
+.selects-links a, .selects-plan a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: inherit;
+  font-size: .88rem;
+  font-weight: 700;
+  text-underline-offset: .2em;
+}
+.selects-notes { margin-top: .3rem; border-top: 1px solid #b7c1bb; font-size: .86rem; }
+.selects-notes a { color: inherit; overflow-wrap: anywhere; text-underline-offset: .2em; }
+.selects-notes ul { padding-inline-start: 1.2em; }
+.selects-notes li + li { margin-top: .35em; }
+.selects-plan { margin: 1rem 0 0; }
+.selects-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (max-width: 900px) {
+  .selects-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@media (max-width: 600px) {
+  .selects-grid, .selects-card--featured { grid-template-columns: minmax(0,1fr); }
+  figure.selects-visual { min-height: 0; aspect-ratio: 3/2; }
+  .selects-filters button { padding-inline: .55rem; font-size: .77rem; }
+}
