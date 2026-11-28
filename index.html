@@ -3,7 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f5f2e9">
+  <meta name="theme-color" content="#0b1723">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="NEXT STOP.">
+  <link rel="icon" type="image/png" sizes="16x16" href="assets/brand/favicon-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/brand/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/brand/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
   <title>Next Stop by George</title>
   <meta name="description" content="跟着風景，走進旅程。George 的香港獨立旅行誌，收錄北海道、東京、峴港・會安和濟州島的路線與出行筆記。">
   <link rel="canonical" href="https://geolhc.github.io/travel-george/">
@@ -13,12 +20,16 @@
   <meta property="og:site_name" content="Next Stop by George">
   <meta property="og:locale" content="zh_HK">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://geolhc.github.io/travel-george/otaru-canal.webp">
-  <meta property="og:image:alt" content="小樽運河初冬景色">
+  <meta property="og:image" content="https://geolhc.github.io/travel-george/assets/brand/social-cover.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="NEXT STOP. BY GEORGE 品牌標誌，背景是地平線上的日出與山巒">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Next Stop by George">
   <meta name="twitter:description" content="跟着風景，走進旅程。George 的香港獨立旅行誌，收錄北海道、東京、峴港・會安和濟州島的路線與出行筆記。">
-  <meta name="twitter:image" content="https://geolhc.github.io/travel-george/otaru-canal.webp">
+  <meta name="twitter:image" content="https://geolhc.github.io/travel-george/assets/brand/social-cover.jpg">
+  <meta name="twitter:image:alt" content="NEXT STOP. BY GEORGE 品牌標誌，背景是地平線上的日出與山巒">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="journal.css">
@@ -35,7 +46,10 @@
   <a class="skip-link" href="#main">跳至主要內容</a>
   <header class="journal-header">
     <div class="frame masthead">
-      <a class="brand" href="./"><strong lang="en">NEXT STOP.</strong> <span lang="en">BY GEORGE</span></a>
+      <a class="brand" href="./" lang="en" aria-label="Next Stop by George">
+        <img src="assets/brand/favicon.svg" alt="" width="36" height="36">
+        <div class="brand-type"><strong>NEXT STOP.</strong><small>BY GEORGE</small></div>
+      </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>選單 <span aria-hidden="true">☰</span></button>
       <nav id="site-nav" aria-label="主選單"><a href="./" aria-current="page">首頁</a><a href="#destinations">目的地</a><a href="#journal">旅行誌</a><a href="#next">四季路線</a><a href="#tech-matrix">隨身指南</a></nav>
     </div>
