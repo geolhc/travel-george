@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#172e29">
-  <title>Hokkaido 2026 — Into the Winter | NEXT STOP.</title>
+  <title>HOKKAIDO — Into the White | NEXT STOP.</title>
   <meta name="description" content="由札幌城市燈火、Kiroro 雪國山景到小樽港町，探索北海道初冬的八日旅行構想、美食、景點與慢遊靈感。">
   <link rel="canonical" href="https://geolhc.github.io/travel-george/hokkaido.html">
-  <meta property="og:title" content="Hokkaido 2026 — Into the Winter | NEXT STOP.">
+  <meta property="og:title" content="HOKKAIDO — Into the White | NEXT STOP.">
   <meta property="og:description" content="由札幌城市燈火、Kiroro 雪國山景到小樽港町，探索北海道初冬的八日旅行構想、美食、景點與慢遊靈感。">
   <meta property="og:url" content="https://geolhc.github.io/travel-george/hokkaido.html">
   <meta property="og:site_name" content="Next Stop by George">
@@ -16,7 +16,7 @@
   <meta property="og:image" content="https://geolhc.github.io/travel-george/otaru-canal.webp">
   <meta property="og:image:alt" content="小樽運河初冬景色">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Hokkaido 2026 — Into the Winter | NEXT STOP.">
+  <meta name="twitter:title" content="HOKKAIDO — Into the White | NEXT STOP.">
   <meta name="twitter:description" content="由札幌城市燈火、Kiroro 雪國山景到小樽港町，探索北海道初冬的八日旅行構想、美食、景點與慢遊靈感。">
   <meta name="twitter:image" content="https://geolhc.github.io/travel-george/otaru-canal.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -29,8 +29,10 @@
 <link rel="stylesheet" href="destination-journal.css">
   <link rel="stylesheet" href="cinematic.css">
   <script src="navigation.js" defer></script>
+  <link rel="stylesheet" href="journey.css">
+  <script src="journey.js" defer></script>
 </head>
-<body id="top">
+<body data-edition="hokkaido" id="top">
   <a class="skip-link" href="#hokkaido">跳至北海道行程</a>
   <header class="journal-header">
     <div class="frame masthead">
@@ -41,15 +43,15 @@
   </header>
 
   <main id="hokkaido">
-    <section class="winter-hero" aria-labelledby="trip-title">
+    <section class="winter-hero destination-cover" aria-labelledby="trip-title">
       <div class="hero-inner wrap">
         <div class="hero-text">
           <p class="kicker">日本北海道 · 初冬 <span aria-hidden="true">／</span> 8 日 7 夜行程構想</p>
-          <p class="kicker" lang="en">HOKKAIDO — Into the Winter</p>
-          <h1 id="trip-title">北海道<br>初冬之旅<span>。</span></h1>
+
+          <h1 id="trip-title" lang="en"><small>HOKKAIDO —</small><em>Into the White</em></h1>
           <p class="hero-route">札幌 <span>→</span> Kiroro <span>→</span> 小樽</p>
           <p class="hero-description">從札幌的城市燈火，到 Kiroro 的雪國山景，再到小樽的港口街道，一段以冬日風景、美食與慢旅行為主題的北海道旅程。留一點時間，感受城市、山間與海港各自的節奏。</p>
-          <a class="primary-link" href="#itinerary">查看每日行程 <span aria-hidden="true">↓</span></a>
+          <a class="primary-link" href="#experience">進入旅程 <span aria-hidden="true">↓</span></a>
         </div>
         <figure class="hero-image">
           <img src="otaru-canal.webp" alt="冬日黃昏的小樽運河，石造倉庫倒映在水面" width="1200" height="1800" fetchpriority="high">
@@ -58,145 +60,41 @@
       </div>
     </section>
 
-    <div class="trip-shell">
-      <nav class="trip-index" aria-label="行程目錄">
-        <a href="#highlights">旅程焦點</a><a href="#trip-brief">旅程一覽</a><a href="#itinerary">每日行程</a><a href="#trip-picks">景點與體驗</a><a href="#food">美食</a><a href="#photo-stories">影像誌</a><a href="#transport">交通</a><a href="#shopping">手信</a><a href="#checklist">出發準備</a><a href="#explore">其他旅程</a>
-      </nav>
-      <section class="trip-brief" id="trip-brief" aria-labelledby="brief-heading">
-        <div class="brief-heading">
-          <div><p class="matrix-label" lang="en">TRIP OVERVIEW</p><h2 id="brief-heading">旅程一覽</h2></div>
-          <p class="george-byline"><span>G</span><b lang="en">George</b><small>香港出發 · 行程整理</small></p>
-        </div>
-      <dl class="trip-stats">
-        <div><dt>目的地</dt><dd>日本北海道</dd></div>
-        <div><dt>季節</dt><dd>初冬</dd></div>
-        <div><dt>旅程長度</dt><dd>8 日 7 夜（行程設計）</dd></div>
-        <div><dt>路線概念</dt><dd>札幌 → Kiroro → 小樽</dd></div>
-        <div><dt>主題</dt><dd>冬日燈火、山間度假、慢旅行</dd></div>
-        <div><dt>內容狀態</dt><dd>行程構想，尚未經親身體驗驗證。路線只供規劃參考。</dd></div>
-      </dl>
-      </section>
-      <section class="journal-spread" id="highlights" aria-labelledby="chapters-title">
+    <nav class="journey-modes" aria-label="北海道旅程模式"><a href="#experience"><span lang="en">Experience</span> 體驗篇章 ↘</a><a href="#discover"><span lang="en">Discover</span> 探索北海道 ↘</a><a href="#journey-plan"><span lang="en">Plan</span> 規劃行程 ↘</a></nav>
+    <section class="mode-section" id="experience" aria-labelledby="experience-title">
+      <header class="mode-heading"><span>體驗篇章</span><h2 lang="en" id="experience-title">Experience</h2></header>
+      <section class="chapter-sequence" id="highlights" aria-labelledby="chapters-title">
         <h2 id="chapters-title">旅程焦點</h2>
-        <div class="journal-cards">
-        <article class="journal-card" id="sapporo">
+        <nav class="chapter-map" aria-label="章節"><a href="#sapporo">01 / Sapporo</a><a href="#kiroro">02 / Kiroro</a><a href="#otaru">03 / Otaru</a></nav>
+        <div class="chapter-reel">
+        <article class="chapter-scene" tabindex="-1" id="sapporo">
           <small lang="en">CHAPTER 01 — SAPPORO</small>
+          <progress class="chapter-position" max="3" value="1" aria-label="第 1 章，共 3 章">1/3</progress>
           <h3 lang="en">City of Lights</h3>
           <p><strong>札幌・城市燈火</strong></p>
           <p>從 <span lang="ja">JRタワー展望室T38</span> 俯瞰札幌，到大通公園感受節日氣氛，再走進 <span lang="ja">さっぽろ朝市</span>、<span lang="ja">札幌諏訪神社</span>與<span lang="ja">白い恋人パーク</span>。海鮮早餐和暖笠笠的湯咖喱，也可以成為行程的一部分。<span lang="ja">サッポロビール博物館</span>的展覽開放安排待核實。</p>
-        </article>
-        <article class="journal-card" id="kiroro">
+        <nav class="chapter-turn" aria-label="篇章翻頁"><a href="#day-1">查看 Day 01 行程 ↗</a><a href="#kiroro">下一章 →</a></nav></article>
+        <article class="chapter-scene" tabindex="-1" id="kiroro">
           <small lang="en">CHAPTER 02 — KIRORO</small>
+          <progress class="chapter-position" max="3" value="2" aria-label="第 2 章，共 3 章">2/3</progress>
           <h3 lang="en">Into the White</h3>
           <p><strong>Kiroro・走進雪國</strong></p>
           <p>離開城市，放慢腳步。山景、雪國攝影、咖啡時光、溫泉及晚間娛樂都是可選構想，視乎天氣、積雪及度假村營運安排。</p>
-        </article>
-        <article class="journal-card" id="otaru">
+        <nav class="chapter-turn" aria-label="篇章翻頁"><a href="#sapporo">← 上一章</a><a href="#day-3">查看 Day 03 行程 ↗</a><a href="#otaru">下一章 →</a></nav></article>
+        <article class="chapter-scene" tabindex="-1" id="otaru">
           <small lang="en">CHAPTER 03 — OTARU</small>
+          <progress class="chapter-position" max="3" value="3" aria-label="第 3 章，共 3 章">3/3</progress>
           <h3 lang="en">The Slow Escape</h3>
           <p><strong>小樽・慢遊港町</strong></p>
           <p>從天狗山的港町景觀，到小樽運河的夜色。沿<span lang="ja">堺町通り</span>探索<span lang="ja">小樽オルゴール堂</span>、<span lang="ja">北一硝子</span>與 LeTAO，讓玻璃工藝、音樂盒與甜品陪旅程慢慢作結。</p>
-        </article>
+        <nav class="chapter-turn" aria-label="篇章翻頁"><a href="#kiroro">← 上一章</a><a href="#day-6">查看 Day 06 行程 ↗</a><a href="#discover">探索北海道 →</a></nav></article>
         </div>
       </section>
-    </div>
-
-    <section class="wrap section" id="stays" aria-labelledby="stays-title">
-      <div class="section-heading">
-        <div><p class="kicker" lang="en">STAY STYLES</p><h2 id="stays-title">住宿構想</h2></div>
-      </div>
-      <div class="stay-grid">
-        <article class="stay"><h3>札幌</h3><p>市中心住宿，方便探索城市。</p></article>
-        <article class="stay"><h3>Kiroro</h3><p>山間度假村，設施、活動及服務視乎實際營運安排。</p></article>
-        <article class="stay"><h3>小樽</h3><p>港町市區住宿，適合慢遊街道同運河。</p></article>
-      </div>
+<section class="journal-spread journal-outer" id="photo-stories"><h2>影像誌</h2><div class="journal-gallery film-strip"><figure><a data-enlarge href="otaru-canal.webp" aria-label="放大目的地參考相"><img width="1200" height="1800" loading="lazy" src="otaru-canal.webp" alt="黃昏嘅小樽運河同岸邊倉庫"></a><figcaption class="journal-caption">北海道・小樽｜目的地參考相。攝影 <a href="https://commons.wikimedia.org/wiki/File:Otaru_Canal_Dusk.jpg">Komatta</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>，橫幅裁切。</figcaption></figure></div></section>
     </section>
-
-    <section class="day-section" id="itinerary" aria-labelledby="itinerary-title">
-      <div class="wrap section">
-        <div class="section-heading">
-          <div><p class="kicker" lang="en">DAY BY DAY</p><h2 id="itinerary-title">每日行程</h2></div>
-          <p>展開八日路線範例。各時段只供規劃參考，景點可按營業及天氣調整。</p>
-        </div>
-        <div class="day-list">
-          <details class="day-plan" open>
-            <summary><span class="day-number" lang="en">Day 01</span><strong lang="en">Hello, Hokkaido</strong><span class="day-place">札幌</span></summary>
-            <div class="day-content">
-              <p><b>狀態</b> 計劃</p>
-              <p><b>抵達</b> 安排由機場前往市區，時段彈性。</p>
-              <p><b>下午</b> 探索札幌市區。</p>
-              <p><b>晚上</b> <span lang="ja">JRタワー展望室T38</span> 夜景、大通公園聖誕市集（檔期待核實）及蟹料理。</p>
-            </div>
-          </details>
-          <details class="day-plan">
-            <summary><span class="day-number" lang="en">Day 02</span><strong lang="en">A Taste of Sapporo</strong><span class="day-place">札幌</span></summary>
-            <div class="day-content">
-              <p><b>狀態</b> 計劃／可選</p>
-              <p><b>上午</b> <span lang="ja">さっぽろ朝市</span>、<span lang="ja">鮨の魚政</span>（資料待核實）及<span lang="ja">札幌諏訪神社</span>。</p>
-              <p><b>下午</b> 湯咖喱（可選）、<span lang="ja">サッポロビール博物館</span>（開放待核實）及<span lang="ja">白い恋人パーク</span>。</p>
-              <p><b>晚上</b> 狸小路及味噌拉麵（可選）。</p>
-            </div>
-          </details>
-          <details class="day-plan">
-            <summary><span class="day-number" lang="en">Day 03</span><strong lang="en">Into the Mountains</strong><span class="day-place">Kiroro</span></summary>
-            <div class="day-content">
-              <p><b>狀態</b> 計劃／可選</p>
-              <p><b>上午</b> 前往山間地區，時段彈性。</p>
-              <p><b>下午</b> 度假村休閒。</p>
-              <p><b>晚上</b> 度假村餐飲及娛樂（可選）。</p>
-            </div>
-          </details>
-          <details class="day-plan">
-            <summary><span class="day-number" lang="en">Day 04</span><strong lang="en">A Winter Wonderland</strong><span class="day-place">Kiroro</span></summary>
-            <div class="day-content">
-              <p><b>狀態</b> 可選</p>
-              <p><b>上午</b> 欣賞冬日山景。</p>
-              <p><b>下午</b> 視乎積雪及營運安排，選擇合適的季節活動或拍攝雪景。</p>
-              <p><b>晚上</b> 溫泉及室內休閒。</p>
-            </div>
-          </details>
-          <details class="day-plan">
-            <summary><span class="day-number" lang="en">Day 05</span><strong lang="en">The Art of Slowing Down</strong><span class="day-place">Kiroro</span></summary>
-            <div class="day-content">
-              <p><b>狀態</b> 可選</p>
-              <p><b>上午</b> 山間早餐及散步。</p>
-              <p><b>下午</b> 咖啡時光或室內活動。</p>
-              <p><b>晚上</b> 留點時間在度假村休息。</p>
-            </div>
-          </details>
-          <details class="day-plan">
-            <summary><span class="day-number" lang="en">Day 06</span><strong lang="en">From Mountains to the Sea</strong><span class="day-place">小樽</span></summary>
-            <div class="day-content">
-              <p><b>狀態</b> 計劃</p>
-              <p><b>上午</b> 前往小樽，時段彈性。</p>
-              <p><b>下午</b> 天狗山（視乎天氣及纜車營運）。</p>
-              <p><b>晚上</b> 海膽料理及小樽運河。</p>
-            </div>
-          </details>
-          <details class="day-plan">
-            <summary><span class="day-number" lang="en">Day 07</span><strong lang="en">A Day in Slow Motion</strong><span class="day-place">小樽</span></summary>
-            <div class="day-content">
-              <p><b>狀態</b> 可選</p>
-              <p><b>上午</b> 三角市場及<span lang="ja">小樽オルゴール堂</span>。</p>
-              <p><b>下午</b> <span lang="ja">堺町通り</span>、LeTAO 及<span lang="ja">北一硝子</span>。</p>
-              <p><b>晚上</b> 運河散步及港町晚餐。</p>
-            </div>
-          </details>
-          <details class="day-plan">
-            <summary><span class="day-number" lang="en">Day 08</span><strong lang="en">Until the Next Stop</strong><span class="day-place">回程</span></summary>
-            <div class="day-content">
-              <p><b>狀態</b> 計劃／可選</p>
-              <p><b>上午</b> <span lang="ja">三井アウトレットパーク 札幌北広島</span>（時間許可）。</p>
-              <p><b>下午</b> 前往機場，時間許可可選購手信。</p>
-              <p><b>回程</b> 時段因應交通安排調整。</p>
-            </div>
-          </details>
-        </div>
-        <p class="matrix-crosslink"><a href="#weather-alternatives">睇天氣後備方案</a></p>
-      </div>
-    </section>
-
-    <section class="journal-spread journal-outer" id="trip-picks" aria-labelledby="picks-heading">
+    <section class="mode-section" id="discover" aria-labelledby="discover-title">
+      <header class="mode-heading"><span>探索北海道</span><h2 lang="en" id="discover-title">Discover</h2></header>
+      <section class="journal-spread journal-outer" id="trip-picks" aria-labelledby="picks-heading">
       <p class="matrix-label" lang="en">Moments to Explore</p>
       <h2 id="picks-heading">值得探索的風景</h2>
       <div class="journal-cards">
@@ -213,8 +111,7 @@
         <article class="journal-card"><small>小樽 · 可選</small><h3><span lang="ja">北一硝子</span></h3><p>探索玻璃工藝。</p></article>
       </div>
     </section>
-
-    <section class="journal-spread journal-outer" id="food" aria-labelledby="food-heading">
+<section class="journal-spread journal-outer" id="food" aria-labelledby="food-heading">
       <p class="matrix-label" lang="en">Taste of Hokkaido</p>
       <h2 id="food-heading">北海道的味道</h2>
       <div class="journal-cards">
@@ -229,21 +126,7 @@
         <article class="journal-card"><small>小樽 · 可選／分店未定</small><h3>LeTAO／<span lang="ja">ルタオ</span></h3><p>甜品與下午茶候選。</p></article>
       </div>
     </section>
-
-    <section class="journal-spread journal-outer" id="photo-stories"><h2>影像誌</h2><div class="journal-gallery"><figure><img loading="lazy" src="otaru-canal.webp" alt="黃昏嘅小樽運河同岸邊倉庫"><figcaption class="journal-caption">北海道・小樽｜目的地參考相。攝影 <a href="https://commons.wikimedia.org/wiki/File:Otaru_Canal_Dusk.jpg">Komatta</a> · <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>，橫幅裁切。</figcaption></figure></div></section>
-
-    <section class="wrap section" id="transport" aria-labelledby="transport-title">
-      <div class="section-heading">
-        <div><p class="kicker" lang="en">GETTING AROUND</p><h2 id="transport-title">北海道交通</h2></div>
-      </div>
-      <aside class="transfer-note">
-        <h3>區域路線示意</h3>
-        <p><span lang="ja">新千歳空港</span>（新千歲機場） → 札幌 → Kiroro → 小樽 → 札幌北廣島（可選） → <span lang="ja">新千歳空港</span></p>
-        <p>可按地區選擇鐵路、巴士或接駁交通。冬季入山前要核對服務安排，回程亦要預留充足時間前往機場。</p>
-      </aside>
-    </section>
-
-    <section class="journal-spread journal-outer" id="shopping" aria-labelledby="shopping-heading">
+<section class="journal-spread journal-outer" id="shopping" aria-labelledby="shopping-heading">
       <p class="matrix-label" lang="en">Bring a Little Hokkaido Home</p>
       <h2 id="shopping-heading">帶一點北海道回家</h2>
       <dl class="trip-stats">
@@ -254,8 +137,130 @@
         <div><dt><span lang="ja">新千歳空港</span>（新千歲機場）</dt><dd>回程選購手信的候選地點。</dd></div>
       </dl>
     </section>
-
-    <section class="check-section" id="checklist" aria-labelledby="checklist-title">
+      <!-- NEXT STOP. SELECTS: insert verified editorial selections here in Task C. -->
+    </section>
+    <section class="mode-section" id="journey-plan" aria-labelledby="journey-plan-title">
+      <header class="mode-heading"><span>規劃行程</span><h2 lang="en" id="journey-plan-title">Plan</h2></header>
+      <div class="trip-shell"><nav class="trip-index" aria-label="行程目錄">
+        <a href="#highlights">旅程焦點</a><a href="#trip-brief">旅程一覽</a><a href="#itinerary">每日行程</a><a href="#trip-picks">景點與體驗</a><a href="#food">美食</a><a href="#photo-stories">影像誌</a><a href="#transport">交通</a><a href="#shopping">手信</a><a href="#checklist">出發準備</a><a href="#explore">其他旅程</a>
+      </nav><section class="trip-brief" id="trip-brief" aria-labelledby="brief-heading">
+        <div class="brief-heading">
+          <div><p class="matrix-label" lang="en">TRIP OVERVIEW</p><h2 id="brief-heading">旅程一覽</h2></div>
+          <p class="george-byline"><span>G</span><b lang="en">George</b><small>香港出發 · 行程整理</small></p>
+        </div>
+      <dl class="trip-stats">
+        <div><dt>目的地</dt><dd>日本北海道</dd></div>
+        <div><dt>季節</dt><dd>初冬</dd></div>
+        <div><dt>旅程長度</dt><dd>8 日 7 夜（行程設計）</dd></div>
+        <div><dt>路線概念</dt><dd>札幌 → Kiroro → 小樽</dd></div>
+        <div><dt>主題</dt><dd>冬日燈火、山間度假、慢旅行</dd></div>
+        <div><dt>內容狀態</dt><dd>行程構想，尚未經親身體驗驗證。路線只供規劃參考。</dd></div>
+      </dl>
+      </section></div>
+<section class="day-section" id="itinerary" aria-labelledby="itinerary-title">
+      <div class="wrap section">
+        <div class="section-heading">
+          <div><p class="kicker" lang="en">DAY BY DAY</p><h2 id="itinerary-title">每日行程</h2></div>
+          <p>展開八日路線範例。各時段只供規劃參考，景點可按營業及天氣調整。</p>
+        </div>
+        <div class="day-list">
+          <details class="day-plan" id="day-1" open>
+            <summary><span class="day-number" lang="en">Day 01</span><strong lang="en">Hello, Hokkaido</strong><span class="day-place">札幌</span></summary>
+            <div class="day-content">
+              <p><b>狀態</b> 計劃</p>
+              <p><b>抵達</b> 安排由機場前往市區，時段彈性。</p>
+              <p><b>下午</b> 探索札幌市區。</p>
+              <p><b>晚上</b> <span lang="ja">JRタワー展望室T38</span> 夜景、大通公園聖誕市集（檔期待核實）及蟹料理。</p>
+            </div>
+          </details>
+          <details class="day-plan" id="day-2">
+            <summary><span class="day-number" lang="en">Day 02</span><strong lang="en">A Taste of Sapporo</strong><span class="day-place">札幌</span></summary>
+            <div class="day-content">
+              <p><b>狀態</b> 計劃／可選</p>
+              <p><b>上午</b> <span lang="ja">さっぽろ朝市</span>、<span lang="ja">鮨の魚政</span>（資料待核實）及<span lang="ja">札幌諏訪神社</span>。</p>
+              <p><b>下午</b> 湯咖喱（可選）、<span lang="ja">サッポロビール博物館</span>（開放待核實）及<span lang="ja">白い恋人パーク</span>。</p>
+              <p><b>晚上</b> 狸小路及味噌拉麵（可選）。</p>
+            </div>
+          </details>
+          <details class="day-plan" id="day-3">
+            <summary><span class="day-number" lang="en">Day 03</span><strong lang="en">Into the Mountains</strong><span class="day-place">Kiroro</span></summary>
+            <div class="day-content">
+              <p><b>狀態</b> 計劃／可選</p>
+              <p><b>上午</b> 前往山間地區，時段彈性。</p>
+              <p><b>下午</b> 度假村休閒。</p>
+              <p><b>晚上</b> 度假村餐飲及娛樂（可選）。</p>
+            </div>
+          </details>
+          <details class="day-plan" id="day-4">
+            <summary><span class="day-number" lang="en">Day 04</span><strong lang="en">A Winter Wonderland</strong><span class="day-place">Kiroro</span></summary>
+            <div class="day-content">
+              <p><b>狀態</b> 可選</p>
+              <p><b>上午</b> 欣賞冬日山景。</p>
+              <p><b>下午</b> 視乎積雪及營運安排，選擇合適的季節活動或拍攝雪景。</p>
+              <p><b>晚上</b> 溫泉及室內休閒。</p>
+            </div>
+          </details>
+          <details class="day-plan" id="day-5">
+            <summary><span class="day-number" lang="en">Day 05</span><strong lang="en">The Art of Slowing Down</strong><span class="day-place">Kiroro</span></summary>
+            <div class="day-content">
+              <p><b>狀態</b> 可選</p>
+              <p><b>上午</b> 山間早餐及散步。</p>
+              <p><b>下午</b> 咖啡時光或室內活動。</p>
+              <p><b>晚上</b> 留點時間在度假村休息。</p>
+            </div>
+          </details>
+          <details class="day-plan" id="day-6">
+            <summary><span class="day-number" lang="en">Day 06</span><strong lang="en">From Mountains to the Sea</strong><span class="day-place">小樽</span></summary>
+            <div class="day-content">
+              <p><b>狀態</b> 計劃</p>
+              <p><b>上午</b> 前往小樽，時段彈性。</p>
+              <p><b>下午</b> 天狗山（視乎天氣及纜車營運）。</p>
+              <p><b>晚上</b> 海膽料理及小樽運河。</p>
+            </div>
+          </details>
+          <details class="day-plan" id="day-7">
+            <summary><span class="day-number" lang="en">Day 07</span><strong lang="en">A Day in Slow Motion</strong><span class="day-place">小樽</span></summary>
+            <div class="day-content">
+              <p><b>狀態</b> 可選</p>
+              <p><b>上午</b> 三角市場及<span lang="ja">小樽オルゴール堂</span>。</p>
+              <p><b>下午</b> <span lang="ja">堺町通り</span>、LeTAO 及<span lang="ja">北一硝子</span>。</p>
+              <p><b>晚上</b> 運河散步及港町晚餐。</p>
+            </div>
+          </details>
+          <details class="day-plan" id="day-8">
+            <summary><span class="day-number" lang="en">Day 08</span><strong lang="en">Until the Next Stop</strong><span class="day-place">回程</span></summary>
+            <div class="day-content">
+              <p><b>狀態</b> 計劃／可選</p>
+              <p><b>上午</b> <span lang="ja">三井アウトレットパーク 札幌北広島</span>（時間許可）。</p>
+              <p><b>下午</b> 前往機場，時間許可可選購手信。</p>
+              <p><b>回程</b> 時段因應交通安排調整。</p>
+            </div>
+          </details>
+        </div>
+        <p class="matrix-crosslink"><a href="#weather-alternatives">睇天氣後備方案</a></p>
+      </div>
+    </section>
+<section class="wrap section" id="stays" aria-labelledby="stays-title">
+      <div class="section-heading">
+        <div><p class="kicker" lang="en">STAY STYLES</p><h2 id="stays-title">住宿構想</h2></div>
+      </div>
+      <div class="stay-grid">
+        <article class="stay"><h3>札幌</h3><p>市中心住宿，方便探索城市。</p></article>
+        <article class="stay"><h3>Kiroro</h3><p>山間度假村，設施、活動及服務視乎實際營運安排。</p></article>
+        <article class="stay"><h3>小樽</h3><p>港町市區住宿，適合慢遊街道同運河。</p></article>
+      </div>
+    </section>
+<section class="wrap section" id="transport" aria-labelledby="transport-title">
+      <div class="section-heading">
+        <div><p class="kicker" lang="en">GETTING AROUND</p><h2 id="transport-title">北海道交通</h2></div>
+      </div>
+      <aside class="transfer-note">
+        <h3>區域路線示意</h3>
+        <p><span lang="ja">新千歳空港</span>（新千歲機場） → 札幌 → Kiroro → 小樽 → 札幌北廣島（可選） → <span lang="ja">新千歳空港</span></p>
+        <p>可按地區選擇鐵路、巴士或接駁交通。冬季入山前要核對服務安排，回程亦要預留充足時間前往機場。</p>
+      </aside>
+    </section>
+<section class="check-section" id="checklist" aria-labelledby="checklist-title">
       <div class="wrap section check-layout">
         <div>
           <p class="kicker" lang="en">BEFORE YOU GO</p><h2 id="checklist-title">出發前的小準備</h2>
@@ -270,8 +275,7 @@
         </div>
       </div>
     </section>
-
-    <section class="journal-spread journal-outer" id="weather-alternatives" aria-labelledby="weather-heading">
+<section class="journal-spread journal-outer" id="weather-alternatives" aria-labelledby="weather-heading">
       <p class="matrix-label" lang="en">WEATHER ALTERNATIVES</p>
       <h2 id="weather-heading">天氣變化時的可選方案</h2>
       <p>遇上風雪或交通延誤，可縮短或調整路線。季節活動、營業時間、交通班次及戶外體驗會因天氣與營運安排而變動，出發前請查閱官方資訊。</p>
@@ -283,8 +287,7 @@
         <div><dt>回程交通時間不足</dt><dd>略過 Outlet，優先前往機場。</dd></div>
       </dl>
     </section>
-
-    <section class="trip-module trip-shell" id="travel-tech" aria-labelledby="tech-heading">
+<section class="trip-module trip-shell" id="travel-tech" aria-labelledby="tech-heading">
       <p class="matrix-label" lang="en">TRAVEL TECH</p><h2 id="tech-heading">旅遊科技</h2>
       <dl class="trip-stats">
         <div><dt>出發前</dt><dd>下載離線地圖，準備充電設備。</dd></div>
@@ -293,7 +296,7 @@
       </dl>
       <p class="matrix-crosslink"><a href="./#tech-matrix">比較各地旅遊科技</a></p>
     </section>
-
+    </section>
     <section class="wrap section trip-archive" aria-labelledby="archive-title">
       <div class="section-heading"><div><p class="kicker">TRIP ARCHIVE</p><h2 id="archive-title">過往旅程</h2></div></div>
       <div class="archive-grid">
@@ -301,7 +304,7 @@
         <a href="da-nang-hoi-an.html"><span>2026 年 9–10 月</span><strong>峴港與會安</strong><b aria-hidden="true">↗</b></a>
       </div>
     </section>
-  <section class="journal-spread journal-outer" id="explore"><h2>再揀一程</h2><div class="journal-more"><a href="archive.html">東京 →</a><a href="da-nang-hoi-an.html">峴港・會安 →</a><a href="jeju.html">濟州島 · 籌備中 →</a><a href="./#destinations">全部目的地 →</a></div></section></main>
+    <section class="journal-spread journal-outer" id="explore"><h2>再揀一程</h2><div class="journal-more"><a href="archive.html">東京 →</a><a href="da-nang-hoi-an.html">峴港・會安 →</a><a href="jeju.html">濟州島 · 籌備中 →</a><a href="./#destinations">全部目的地 →</a></div></section>
   </main>
   <footer class="george-footer"><div class="trip-shell footer-inner">
       <a class="footer-brand" href="./"><strong lang="en">NEXT STOP.</strong> <span lang="en">BY GEORGE</span></a>
