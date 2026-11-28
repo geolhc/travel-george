@@ -86,8 +86,7 @@ section[id] { scroll-margin-top: 65px; }
 .day-plan[open] summary::after { content: "−"; }
 .day-plan summary:hover, .day-plan[open] summary { background: #f0f4e7; }
 .day-plan summary:focus-visible { outline-offset: -3px; }
-.day-plan time { font-weight: 700; font-variant-numeric: tabular-nums; }
-.day-plan time small { margin-left: 2px; color: var(--muted); }
+.day-plan .day-number { font-weight: 700; font-variant-numeric: tabular-nums; }
 .day-plan strong { font-size: .96rem; }
 .day-place { padding: 1px 8px; border: 1px solid var(--line); border-radius: 30px; color: var(--muted); font-size: .73rem; }
 .day-content { padding: 12px 35px 19px 120px; color: var(--muted); font-size: .92rem; }
@@ -145,9 +144,10 @@ section[id] { scroll-margin-top: 65px; }
   .flight-grid, .stay-grid, .archive-grid, .check-layout { grid-template-columns: 1fr; }
   .flight { min-height: 78px; padding: 12px 14px; }
   .day-plan summary { grid-template-columns: 64px minmax(0, 1fr) 18px; gap: 6px; padding-inline: 10px; }
-  .day-plan time { font-size: .84rem; }
+  .day-plan .day-number { font-size: .84rem; }
   .day-plan strong { font-size: .9rem; }
-  .day-place { display: none; }
+  .day-place { grid-column: 2; grid-row: 2; justify-self: start; }
+  .day-plan summary::after { grid-column: 3; grid-row: 1 / span 2; }
   .day-content { padding: 11px 15px 15px; }
   .transfer-list li { grid-template-columns: 51px 1fr; }
   .transfer-list li > a { grid-column: 2; padding-block: 3px; }
