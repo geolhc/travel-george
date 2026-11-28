@@ -32,9 +32,10 @@ def visual(item):
     if media := item.get('media'):
         credit = link(media['sourceUrl'], media['credit'])
         license_link = link(media['licenseUrl'], media['license'])
+        caption = escape(media.get('caption', '風景照片'))
         return f'''            <figure class="selects-visual">
               <img src="{escape(media['src'])}" alt="{escape(media['alt'])}" width="{media['width']}" height="{media['height']}" loading="lazy" decoding="async">
-              <figcaption>風景照片 · {credit} · {license_link} · 橫幅裁切</figcaption>
+              <figcaption>{caption} · {credit} · {license_link} · 橫幅裁切</figcaption>
             </figure>'''
     return f'''            <div class="selects-visual selects-type" aria-hidden="true">
               <span lang="en">{escape(item['title']['en'])}</span>

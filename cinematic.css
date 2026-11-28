@@ -73,6 +73,10 @@
 .journal-header.nav-ready .brand small,
 .journal-header.nav-ready nav a:hover { color: var(--brand-gold); }
 .journal-header.nav-ready nav a { color: var(--brand-ivory); }
+.journal-header.nav-ready :focus-visible {
+  outline: 2px solid var(--brand-gold);
+  outline-offset: 3px;
+}
 .journal-header.nav-ready nav a[aria-current] {
   text-decoration: underline;
   text-underline-offset: .4em;

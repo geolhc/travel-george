@@ -6,6 +6,7 @@
 .journal-card p,.journal-caption { line-height:1.75; margin:.45rem 0 }
 .journal-card small,.journal-caption { color:#47584f }
 .journal-card a,.journal-more a { display:inline-flex; align-items:center; min-height:44px; text-underline-offset:.24em }
+.journal-card a { text-decoration:underline }
 .journal-gallery {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr)); gap:1.25rem}
 .journal-gallery figure {margin:0}
 .journal-gallery img,.journal-plate { width:100%; aspect-ratio:16/9; object-fit:cover; display:block }
