@@ -21,8 +21,17 @@
 }
 .destination-cover figcaption { z-index: 1; background: #15252be0; }
 .destination-cover .hero-text { padding-block: clamp(4rem,9vw,9rem); }
-.destination-cover h1 small { display: block; font: 600 .8rem/2 var(--trip-mono); letter-spacing: .35em; }
-.destination-cover h1 em { display: block; font: italic 400 clamp(4rem,9vw,9rem)/1.06 var(--journal-display); letter-spacing: -.055em; }
+.editorial-subtitle {
+  font: italic 400 clamp(1.2rem,2.4vw,2rem)/1.3 var(--journal-display);
+  margin: .25em 0 .7em;
+}
+.film-lead > .editorial-subtitle { line-height: 1.3; }
+.chapter-entry .editorial-subtitle { color: #ffe1b7; font-size: clamp(1.15rem,2vw,1.6rem); }
+.film-tagline span {
+  display: block;
+  font: italic 400 clamp(1.15rem,2.5vw,1.8rem)/1.3 var(--journal-display);
+  margin-top: .4em;
+}
 .destination-cover .kicker,.destination-cover .hero-route span { color: #e2ccac; }
 .destination-cover .primary-link { background: #f3eadc; color: #142228; border-radius: 0; }
 .journey-modes,.chapter-map,.chapter-turn { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem 2rem; }
@@ -33,7 +42,7 @@
 .mode-section > .mode-heading,.chapter-sequence { width: min(90%,72rem); margin-inline: auto; }
 .mode-heading { padding-top: 1rem; border-top: 1px solid #9faaa9; color: var(--atmosphere); }
 .mode-heading span { font-size: .8rem; }
-.mode-heading h2 { font: italic 400 clamp(3.5rem,8vw,7rem)/1.06 var(--journal-display); letter-spacing: -.04em; margin: .1em 0 .38em; }
+.mode-heading h2 { font: 600 clamp(2rem,5vw,4.5rem)/1.18 var(--edition-serif); margin: .1em 0 .38em; }
 .chapter-sequence > h2 { font-size: 1.1rem; }
 .chapter-map { margin: .5rem 0 1.3rem; }
 .chapter-map [aria-current] { font-weight: bold; text-decoration-thickness: 3px; }
@@ -55,7 +64,7 @@
 }
 .chapter-reel #otaru { background: #483c36; color: #fff3dc; }
 .chapter-reel #otaru::before { background: linear-gradient(90deg,#483c36,transparent 62%),url(otaru-canal.webp) center 60%/cover; inset-inline-start: 53%; clip-path: none; }
-.chapter-reel h3 { font: italic 400 clamp(2.8rem,6vw,6rem)/1.05 var(--journal-display); margin: .22em 0; }
+.chapter-reel h3 { font: 600 clamp(1.55rem,4vw,3.45rem)/1.2 var(--edition-serif); margin: .22em 0; }
 .chapter-reel small { font: 600 .76rem/1.6 var(--trip-mono); letter-spacing: .13em; }
 .chapter-reel p { max-width: 44em; }
 .chapter-turn { border-top: 1px solid currentColor; margin-top: 1.25rem; font-size: .88rem; }
@@ -97,7 +106,6 @@
   text-underline-offset: .22em;
 }
 .selects-shortcut { margin-bottom: 1.2rem; }
-.selects-shortcut [lang="en"],
 .selects-home [lang="en"],
 .selects-kicker {
   font: 600 .78rem/1.5 var(--trip-mono);
